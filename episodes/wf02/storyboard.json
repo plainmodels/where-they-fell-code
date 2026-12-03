@@ -1,0 +1,1040 @@
+{
+ "episode": "wf02",
+ "title": "Yahoo: How a $127 Billion Company Sold for $4.8 Billion",
+ "case": "CASE 02 · YAHOO",
+ "voice": "am_puck",
+ "lang": "en-us",
+ "speed": 1.1,
+ "gap": 0.5,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "coldopen",
+   "p": {
+    "hi": "$127bn",
+    "lo": "$4.8bn"
+   },
+   "yr": 2000,
+   "text": "You never paid Yahoo a cent, but it was worth 127 billion dollars. Then it sold for 4.8 billion, and lost its name. How?",
+   "visual": "a generic web-directory page (no logo) built line by line; '$127bn' then '$4.8bn'; the page's name plate is wiped",
+   "say": "You never paid Yahhoo a cent, but it was worth 127 billion dollars. Then it sold for four point eight billion, and lost its name. How?",
+   "sfx": [
+    [
+     0.05,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "teaser",
+   "p": {
+    "payAt": 0.0,
+    "barsAt": 0.419
+   },
+   "yr": 2015,
+   "text": "The twist: by the end of 2015, on paper, the shares Yahoo held in two Asian companies were worth more than the stock market's price for all of Yahoo. Our numbers: at its highest close, in January 2000, the market valued Yahoo at about 127 billion dollars. In June 2017, Verizon paid about 4.8 billion for its web business. The sources are in the description.",
+   "visual": "payoff card first (stakes bar taller than the whole-company bar, end 2015), then the two value bars 126.9 vs 4.76",
+   "say": "The twist: by the end of 2015, on paper, the shares Yahhoo held in two Asian companies were worth more than the stock market's price for all of Yahhoo. Our numbers: at its highest close, in January 2000, the market valued Yahhoo at about 127 billion dollars. In June 2017, Verizon paid about four point eight billion for its web business. The sources are in the description."
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "kicker": "CASE 02",
+    "title": [
+     "Yahoo: how a $127 billion",
+     "company sold for $4.8 billion"
+    ],
+    "sub": "and why its investments ended up worth more than it was"
+   },
+   "yr": 2017,
+   "text": "So how did the front door of the web end up worth less than its own investments? And what is left of it now?",
+   "visual": "title card",
+   "gap": 0.8
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "A chain of decisions",
+    "px": 42,
+    "items": [
+     "The directory, and search rented then rebuilt",
+     "The media company",
+     "The offers it turned down",
+     "The stakes that outgrew it",
+     "The breaches and the sale",
+     "What remains"
+    ]
+   },
+   "yr": 2026,
+   "text": "We will take it as a chain of decisions. The directory. Search, rented and then rebuilt. The media company. The offers it turned down. The stakes that outgrew it. The breaches. The sale. And what remains. All along, we will use the company's own numbers, year by year, from its annual reports.",
+   "visual": "eight chapters"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · The front door",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "1994",
+      "t": "A guide to the Web",
+      "s": "David Filo and Jerry Yang, Stanford"
+     },
+     {
+      "d": "MARCH 1995",
+      "t": "Yahoo incorporated"
+     },
+     {
+      "d": "APRIL 1996",
+      "t": "Shares listed",
+      "s": "initial public offering"
+     }
+    ],
+    "hl": [
+     0
+    ],
+    "ats": [
+     0.02,
+     0.658,
+     0.863
+    ],
+    "src": "Yahoo annual report (10-K), 1996"
+   },
+   "yr": 1994,
+   "text": "Yahoo was started in 1994 by David Filo and Jerry Yang, two graduate students at Stanford, as a guide to the World Wide Web. It was incorporated in March 1995, and went public in April 1996.",
+   "visual": "1994 guide, Mar 1995 incorporated, Apr 1996 IPO (10-K FY1996)",
+   "say": "Yahhoo was started in nineteen ninety-four by David Fy-lo and Jerry Yang, two graduate students at Stanford, as a guide to the World Wide Web. It was incorporated in March nineteen ninety-five, and went public in April nineteen ninety-six."
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · The front door",
+   "scene": "directory",
+   "p": {
+    "listAt": 0.726,
+    "n": 500000,
+    "cats": 14
+   },
+   "yr": 1996,
+   "text": "The guide was a directory, built by people. Yahoo's staff looked at websites and filed them into a tree of subjects: Arts and Humanities, Business and Economy, Computers and Internet, and so on, each branch splitting into smaller ones. By December 1996, the directory held more than 500,000 listings under 14 main categories.",
+   "visual": "a subject tree grows; a listing card is filed by hand; counter 500,000+",
+   "say": "The guide was a directory, built by people. Yahhoo's staff looked at websites and filed them into a tree of subjects: Arts and Humanities, Business and Economy, Computers and Internet, and so on, each branch splitting into smaller ones. By December nineteen ninety-six, the directory held more than five hundred thousand listings under 14 main categories."
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · The front door",
+   "scene": "adflow",
+   "p": {
+    "pvAt": 0.633,
+    "pv2At": 0.864,
+    "pv": {
+     "Dec 1996": 20,
+     "Dec 1999": 465
+    }
+   },
+   "yr": 1999,
+   "text": "The business model was simple. Using Yahoo was free. Pages carried banner advertisements, and advertisers paid to be seen. So the number that mattered was page views. In December 1996, Yahoo served about 20 million pages a day. In December 1999, about 465 million.",
+   "visual": "user -> page with a banner -> advertiser pays; page-view counter 20m -> 465m a day",
+   "say": "The business model was simple. Using Yahhoo was free. Pages carried banner advertisements, and advertisers paid to be seen. So the number that mattered was page views. In December nineteen ninety-six, Yahhoo served about 20 million pages a day. In December nineteen ninety-nine, about 465 million."
+  },
+  {
+   "id": "b08",
+   "chapter": "1 · The front door",
+   "scene": "ychart",
+   "p": {
+    "to": 2000,
+    "gat": 0.159,
+    "gspan": 0.25,
+    "mvAt": 0.352,
+    "labels": [
+     [
+      1996,
+      "rev"
+     ],
+     [
+      2000,
+      "rev"
+     ]
+    ],
+    "peak": true,
+    "peakAt": 0.495
+   },
+   "yr": 2000,
+   "text": "Here is that growth in Yahoo's own annual reports. Revenue: 24 million dollars in 1996, and 1.1 billion in 2000. And here is what the stock market made of it. At its highest closing price, in the first days of January 2000, Yahoo was worth about 127 billion dollars, by our estimate: share price times shares outstanding.",
+   "visual": "revenue and net income bars 1996-2000; market value range bars 1999-2000; peak stamped",
+   "say": "Here is that growth in Yahhoo's own annual reports. Revenue: 24 million dollars in nineteen ninety-six, and one point one billion in 2000. And here is what the stock market made of it. At its highest closing price, in the first days of January 2000, Yahhoo was worth about 127 billion dollars, by our estimate: share price times shares outstanding.",
+   "sfx": [
+    [
+     0.72,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b09",
+   "chapter": "1 · The front door",
+   "scene": "ychart",
+   "p": {
+    "to": 2001,
+    "from": 2000,
+    "gat": 0.48,
+    "gspan": 0.1,
+    "labels": [
+     [
+      2001,
+      "rev"
+     ],
+     [
+      2001,
+      "ni"
+     ],
+     [
+      2001,
+      "mvl"
+     ]
+    ],
+    "hl": [
+     2001
+    ]
+   },
+   "yr": 2001,
+   "text": "Then the dot-com bubble burst. Yahoo's annual report for 2001 describes its advertisers shifting from internet companies to more traditional businesses. Revenue fell to 717 million dollars that year, and Yahoo lost 93 million. At its lowest price in 2001, the market valued the whole company at under 5 billion dollars.",
+   "visual": "2001 bars; the market-value bar's low end drops under $5bn",
+   "say": "Then the dot com bubble burst. Yahhoo's annual report for 2001 describes its advertisers shifting from internet companies to more traditional businesses. Revenue fell to 717 million dollars that year, and Yahhoo lost 93 million. At its lowest price in 2001, the market valued the whole company at under 5 billion dollars."
+  },
+  {
+   "id": "b10",
+   "chapter": "2 · Search, rented then rebuilt",
+   "scene": "search",
+   "p": {
+    "mode": "rent",
+    "boxAt": 0.414,
+    "warAt": 0.742
+   },
+   "yr": 2000,
+   "text": "Meanwhile, the way people found things was changing. A directory needs people to file every site, and the web was growing faster than any staff could. So when Yahoo's directory had no good match, it showed web-wide results from another company's search engine: Google's. Under a deal signed in June 2000, Yahoo also received a warrant, a right to buy Google shares.",
+   "visual": "`search` (rent): directory results box above a 'web results from Google' box",
+   "say": "Meanwhile, the way people found things was changing. A directory needs people to file every site, and the web was growing faster than any staff could. So when Yahhoo's directory had no good match, it showed web-wide results from another company's search engine: Google's. Under a deal signed in June 2000, Yahhoo also received a warrant, a right to buy Google shares."
+  },
+  {
+   "id": "b11",
+   "chapter": "2 · Search, rented then rebuilt",
+   "scene": "quote",
+   "p": {
+    "head": "17 April 2001 · Terry Semel to be chairman and chief executive",
+    "quote": {
+     "lines": [
+      "The opportunities for combining",
+      "traditional marketing and media with",
+      "the interactivity of the Internet",
+      "are extraordinary."
+     ],
+     "who": "Terry Semel",
+     "where": "Yahoo press release, 17 April 2001 (8-K)",
+     "px": 46
+    },
+    "foot": [
+     "a 24-year veteran of Warner Bros."
+    ],
+    "footAt": 0.08
+   },
+   "yr": 2001,
+   "text": "In May 2001, Yahoo brought in a new chief executive from Hollywood: Terry Semel, who had spent 24 years at Warner Bros. In the announcement, Semel said: the opportunities for combining traditional marketing and media with the interactivity of the Internet are extraordinary.",
+   "visual": "Terry Semel, Yahoo press release, 17 April 2001",
+   "say": "In May 2001, Yahhoo brought in a new chief executive from Hollywood: Terry Semmel, who had spent 24 years at Warner Bros. In the announcement, Semmel said: the opportunities for combining traditional marketing and media with the interactivity of the Internet are extraordinary."
+  },
+  {
+   "id": "b12",
+   "chapter": "2 · Search, rented then rebuilt",
+   "scene": "search",
+   "p": {
+    "mode": "build",
+    "inkAt": 0.146,
+    "ovAt": 0.458,
+    "ownAt": 0.613,
+    "ink": 290,
+    "ov": 1.7
+   },
+   "yr": 2004,
+   "text": "Semel's Yahoo then bought its way into search. In March 2003, it completed the purchase of Inktomi, a search engine, for about 290 million dollars. In October 2003, Overture, for about 1.7 billion. And in February 2004, Yahoo launched its own search technology, built on Inktomi, to replace the results it had been renting.",
+   "visual": "`search` (build): Inktomi and Overture blocks slot in; the Google box is replaced",
+   "say": "Semmel's Yahhoo then bought its way into search. In March 2003, it completed the purchase of Inktomi, a search engine, for about 290 million dollars. In October 2003, Overture, for about one point seven billion. And in February 2004, Yahhoo launched its own search technology, built on Inktomi, to replace the results it had been renting."
+  },
+  {
+   "id": "b13",
+   "chapter": "2 · Search, rented then rebuilt",
+   "scene": "auction",
+   "p": {
+    "bidAt": 0.336,
+    "clickAt": 0.466
+   },
+   "yr": 2003,
+   "text": "Overture mattered more than the search engine. It sold what Yahoo's filings call pay-for-performance search: advertisers bid on the words people type, and pay when someone clicks. Ads that match what you are looking for, priced by auction. It is the same basic idea Google's search ads used. Now Yahoo owned a version of it.",
+   "visual": "a typed query; three bids; the winning ad shown; 'pay per click'",
+   "say": "Overture mattered more than the search engine. It sold what Yahhoo's filings call pay for performance search: advertisers bid on the words people type, and pay when someone clicks. Ads that match what you are looking for, priced by auction. It is the same basic idea Google's search ads used. Now Yahhoo owned a version of it."
+  },
+  {
+   "id": "b14",
+   "chapter": "3 · The media company",
+   "scene": "ychart",
+   "p": {
+    "to": 2006,
+    "from": 2001,
+    "gat": 0.148,
+    "gspan": 0.3,
+    "labels": [
+     [
+      2002,
+      "rev"
+     ],
+     [
+      2006,
+      "rev"
+     ]
+    ],
+    "card": [
+     "2009",
+     "88% of revenue",
+     "from 'marketing services' (10-K)"
+    ],
+    "cardAt": 0.667
+   },
+   "yr": 2006,
+   "text": "Under Semel, the advertising machine grew fast. Revenue went from 953 million dollars in 2002 to 6.4 billion in 2006. Yahoo built news, finance, sports and entertainment pages: places to show ads to a huge audience. By 2009, 88 percent of its revenue came from what it called marketing services. Advertising, in other words.",
+   "visual": "revenue bars 2002-2006; card '88% of revenue: marketing services (2009)'",
+   "say": "Under Semmel, the advertising machine grew fast. Revenue went from 953 million dollars in 2002 to six point four billion in 2006. Yahhoo built news, finance, sports and entertainment pages: places to show ads to a huge audience. By 2009, 88 percent of its revenue came from what it called marketing services. Advertising, in other words."
+  },
+  {
+   "id": "b15",
+   "chapter": "3 · The media company",
+   "scene": "statement",
+   "p": {
+    "px": 64,
+    "lines": [
+     "2006: Yahoo offers about $1 billion",
+     "for Facebook",
+     "Facebook says no"
+    ],
+    "accent": [
+     2
+    ],
+    "sub": "reported by TechCrunch from Yahoo's internal documents (Dec 2006): a press report, not a filing",
+    "src": "TechCrunch, 12 December 2006"
+   },
+   "yr": 2006,
+   "text": "In 2006, Yahoo tried to buy a young social network. According to TechCrunch, which reported on Yahoo's internal documents, Yahoo offered about 1 billion dollars for Facebook, and Facebook turned it down.",
+   "visual": "'reported: about $1bn for Facebook, 2006 - rejected' (TechCrunch, Dec 2006); press report, not a filing",
+   "say": "In 2006, Yahhoo tried to buy a young social network. According to Tech Crunch, which reported on Yahhoo's internal documents, Yahhoo offered about 1 billion dollars for Facebook, and Facebook turned it down."
+  },
+  {
+   "id": "b16",
+   "chapter": "3 · The media company",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "MAY 2001",
+      "t": "Terry Semel chief executive",
+      "s": "chairman too"
+     },
+     {
+      "d": "18 JUNE 2007",
+      "t": "Jerry Yang chief executive",
+      "s": "Semel: non-executive chairman"
+     }
+    ],
+    "hl": [
+     1
+    ],
+    "ats": [
+     0.02,
+     0.15
+    ],
+    "src": "Yahoo press releases (8-K), April 2001 and June 2007"
+   },
+   "yr": 2007,
+   "text": "In June 2007, Semel stepped back to non-executive chairman, and co-founder Jerry Yang became chief executive.",
+   "visual": "18 Jun 2007 Yang CEO, Semel non-executive chairman (8-K)",
+   "say": "In June 2007, Semmel stepped back to non-executive chairman, and co-founder Jerry Yang became chief executive."
+  },
+  {
+   "id": "b17",
+   "chapter": "4 · The offers it turned down",
+   "scene": "offer",
+   "p": {
+    "per": 31,
+    "prem": 62,
+    "tot": 44.6,
+    "totAt": 0.422,
+    "oneAt": 0.682
+   },
+   "yr": 2008,
+   "text": "Seven months later, on the 1st of February 2008, Microsoft offered to buy Yahoo for 31 dollars a share, half in cash and half in Microsoft stock. About 44.6 billion dollars in all, 62 percent above Yahoo's closing price the day before. Its announcement said online advertising was increasingly dominated by one player. It did not name the player.",
+   "visual": "$31 a share vs the previous close; $44.6bn; 62% premium (Microsoft press release)",
+   "say": "Seven months later, on the 1st of February 2008, Microsoft offered to buy Yahhoo for 31 dollars a share, half in cash and half in Microsoft stock. About forty-four point six billion dollars in all, 62 percent above Yahhoo's closing price the day before. Its announcement said online advertising was increasingly dominated by one player. It did not name the player.",
+   "sfx": [
+    [
+     0.05,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b18",
+   "chapter": "4 · The offers it turned down",
+   "scene": "quote",
+   "p": {
+    "head": "11 February 2008 · Yahoo's board",
+    "quote": {
+     "lines": [
+      "the Board believes that Microsoft's proposal",
+      "substantially undervalues Yahoo! …",
+      "as well as our substantial",
+      "unconsolidated investments."
+     ],
+     "who": "Yahoo! Board of Directors",
+     "where": "Yahoo press release, 11 February 2008 (8-K)",
+     "px": 44,
+     "hot": [
+      3
+     ]
+    },
+    "foot": [
+     "unconsolidated investments: stakes in other companies, such as Yahoo Japan and Alibaba"
+    ],
+    "footAt": 0.75
+   },
+   "yr": 2008,
+   "text": "Ten days later, Yahoo's board said no. Its statement said the proposal substantially undervalued Yahoo, and its list of reasons ended with: our substantial unconsolidated investments. Remember that phrase.",
+   "visual": "Yahoo board statement, 11 Feb 2008",
+   "say": "Ten days later, Yahhoo's board said no. Its statement said the proposal substantially undervalued Yahhoo, and its list of reasons ended with: our substantial unconsolidated investments. Remember that phrase."
+  },
+  {
+   "id": "b19",
+   "chapter": "4 · The offers it turned down",
+   "scene": "quote",
+   "p": {
+    "head": "3 May 2008 · Steve Ballmer to Jerry Yang",
+    "quote": {
+     "lines": [
+      "I hereby formally withdraw",
+      "Microsoft's proposal",
+      "to acquire Yahoo!."
+     ],
+     "who": "Steve Ballmer, chief executive, Microsoft",
+     "where": "letter of 3 May 2008, Microsoft News Center",
+     "px": 52
+    },
+    "foot": [
+     "Microsoft was willing to go to $33 a share; Yahoo wanted at least $4 more (Ballmer's account)"
+    ],
+    "footAt": 0.05
+   },
+   "yr": 2008,
+   "text": "In the talks that followed, Microsoft said it was willing to go to 33 dollars a share. By Steve Ballmer's account, Yahoo wanted at least 4 dollars more. On the 3rd of May 2008, Ballmer wrote: I hereby formally withdraw Microsoft's proposal to acquire Yahoo.",
+   "visual": "Steve Ballmer letter to Jerry Yang, 3 May 2008 (Microsoft)",
+   "say": "In the talks that followed, Microsoft said it was willing to go to 33 dollars a share. By Steve Bawlmer's account, Yahhoo wanted at least 4 dollars more. On the 3rd of May 2008, Bawlmer wrote: I hereby formally withdraw Microsoft's proposal to acquire Yahhoo."
+  },
+  {
+   "id": "b20",
+   "chapter": "4 · The offers it turned down",
+   "scene": "ychart",
+   "p": {
+    "to": 2008,
+    "from": 2006,
+    "gat": 0.05,
+    "gspan": 0.2,
+    "labels": [
+     [
+      2008,
+      "mvl"
+     ]
+    ],
+    "hl": [
+     2008
+    ],
+    "line": {
+     "v": 44.6,
+     "lab": "Microsoft's offer, Feb 2008: $44.6bn"
+    },
+    "lineAt": 0.02
+   },
+   "yr": 2008,
+   "text": "By late 2008, in the financial crisis, Yahoo's share price touched 8 dollars 94 cents. At that low, the company was worth about 12 billion dollars, by our estimate.",
+   "visual": "market value range bars 2001-2008; 2008 low ~$11.9bn against the $44.6bn offer line",
+   "say": "By late 2008, in the financial crisis, Yahhoo's share price touched 8 dollars 94 cents. At that low, the company was worth about 12 billion dollars, by our estimate."
+  },
+  {
+   "id": "b21",
+   "chapter": "4 · The offers it turned down",
+   "scene": "search",
+   "p": {
+    "mode": "handover",
+    "bartzAt": 0.03,
+    "bingAt": 0.277,
+    "splitAt": 0.544,
+    "pct": 88,
+    "spentAt": 0.792,
+    "spent": 2
+   },
+   "yr": 2009,
+   "text": "Then came the decision that closed the search chapter. In January 2009, Yahoo hired Carol Bartz as chief executive. In July, it agreed a ten-year deal with Microsoft: Microsoft's search engine, Bing, would power Yahoo's search, and Yahoo would keep 88 percent of the revenue from searches on its own sites for the first five years. The search business Yahoo had spent about 2 billion dollars assembling was handed over.",
+   "visual": "`search` (handover): the Yahoo search box now fed by 'Microsoft Bing'; split 88 / 12",
+   "say": "Then came the decision that closed the search chapter. In January 2009, Yahhoo hired Carol Barts as chief executive. In July, it agreed a ten-year deal with Microsoft: Microsoft's search engine, Bing, would power Yahhoo's search, and Yahhoo would keep 88 percent of the revenue from searches on its own sites for the first five years. The search business Yahhoo had spent about 2 billion dollars assembling was handed over."
+  },
+  {
+   "id": "b22",
+   "chapter": "4 · The offers it turned down",
+   "scene": "ychart",
+   "p": {
+    "to": 2011,
+    "from": 2008,
+    "gat": 0.1,
+    "gspan": 0.3,
+    "labels": [
+     [
+      2010,
+      "rev"
+     ],
+     [
+      2011,
+      "rev"
+     ]
+    ],
+    "bracket": [
+     2010,
+     2011,
+     "from 2010: only Yahoo's share of search revenue"
+    ],
+    "bracketAt": 0.1
+   },
+   "yr": 2011,
+   "text": "That deal also changed how Yahoo counted its money: it now reported only its share of that search revenue. That is part of why reported revenue fell from 6.3 billion dollars in 2010 to 5 billion in 2011.",
+   "visual": "revenue 2008-2011, a bracket on 2010-2011 'reported net from 2010'",
+   "say": "That deal also changed how Yahhoo counted its money: it now reported only its share of that search revenue. That is part of why reported revenue fell from six point three billion dollars in 2010 to 5 billion in 2011."
+  },
+  {
+   "id": "b23",
+   "chapter": "5 · Worth more than itself",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "1 APRIL 1996",
+      "t": "Yahoo Japan joint venture",
+      "s": "with SoftBank · Yahoo owns about 34%"
+     },
+     {
+      "d": "OCTOBER 2005",
+      "t": "About 40% of Alibaba",
+      "s": "for $1bn cash + Yahoo's China business"
+     }
+    ],
+    "hl": [
+     1
+    ],
+    "ats": [
+     0.218,
+     0.512
+    ],
+    "src": "Yahoo annual reports (10-K), 1996, 2001 and 2005"
+   },
+   "yr": 2005,
+   "text": "While its own business stalled, two old investments kept growing. Since 1996, Yahoo had owned about a third of Yahoo Japan, a joint venture with SoftBank. And in 2005, Yahoo paid 1 billion dollars in cash, plus its own China business, for about 40 percent of a Chinese e-commerce company called Alibaba.",
+   "visual": "Apr 1996 Yahoo Japan JV (~34%); Oct 2005 Alibaba (~40%, $1bn + Yahoo China)",
+   "say": "While its own business stalled, two old investments kept growing. Since nineteen ninety-six, Yahhoo had owned about a third of Yahhoo Japan, a joint venture with Soft Bank. And in 2005, Yahhoo paid 1 billion dollars in cash, plus its own China business, for about 40 percent of a Chinese e commerce company called Alibaba."
+  },
+  {
+   "id": "b24",
+   "chapter": "5 · Worth more than itself",
+   "scene": "figures",
+   "p": {
+    "head": "Yahoo's Alibaba shares",
+    "items": [
+     {
+      "big": "$7.1bn",
+      "small": "2012: 523 million shares sold back to Alibaba"
+     },
+     {
+      "big": "$9.4bn",
+      "small": "Sep 2014: 140 million sold at the stock market debut, $68 each"
+     },
+     {
+      "big": "384m",
+      "small": "shares still kept",
+      "hot": true
+     }
+    ],
+    "ats": [
+     0.096,
+     0.472,
+     0.852
+    ],
+    "src": "Yahoo annual reports (10-K), 2012, 2014 and 2016"
+   },
+   "yr": 2014,
+   "text": "Alibaba grew very fast. In 2012, Yahoo sold 523 million Alibaba shares back to Alibaba for about 7.1 billion dollars. In September 2014, at Alibaba's stock market debut, it sold 140 million more, for 9.4 billion. And it still kept 384 million shares.",
+   "visual": "2012 $7.1bn; 2014 $9.4bn; 384m shares kept (10-K)",
+   "say": "Alibaba grew very fast. In 2012, Yahhoo sold 523 million Alibaba shares back to Alibaba for about seven point one billion dollars. In September 2014, at Alibaba's stock market debut, it sold 140 million more, for nine point four billion. And it still kept 384 million shares."
+  },
+  {
+   "id": "b24b",
+   "chapter": "5 · Worth more than itself",
+   "scene": "equity",
+   "p": {
+    "lineAt": 0.363,
+    "v": 1.06
+   },
+   "yr": 2014,
+   "text": "Why did these stakes not simply show up in Yahoo's profits? Because Yahoo did not control those companies. It booked its share of their profits on a single line, earnings in equity interests: about 1.06 billion dollars in 2014. The rest of their value was visible only in their own share prices.",
+   "visual": "two outside boxes feed one thin line into Yahoo's income statement: 'earnings in equity interests, 2014: $1.06bn'",
+   "say": "Why did these stakes not simply show up in Yahhoo's profits? Because Yahhoo did not control those companies. It booked its share of their profits on a single line, earnings in equity interests: about one point zero six billion dollars in 2014. The rest of their value was visible only in their own share prices."
+  },
+  {
+   "id": "b25",
+   "chapter": "5 · Worth more than itself",
+   "scene": "stakes",
+   "p": {
+    "mode": "parts",
+    "ats": [
+     0.143,
+     0.321,
+     0.446,
+     0.583,
+     0.667
+    ]
+   },
+   "yr": 2015,
+   "text": "Now the strange arithmetic. At the end of 2015, Yahoo's Alibaba shares were valued at 31.2 billion dollars. Its Yahoo Japan stake, about 8.3 billion. Its cash and securities, another 6.8 billion. Together, about 46 billion. But in the last three months of 2015, the stock market valued all of Yahoo at between 27 and 34 billion dollars.",
+   "visual": "stacked bar of what Yahoo owned vs the range of what the market paid",
+   "say": "Now the strange arithmetic. At the end of 2015, Yahhoo's Alibaba shares were valued at thirty-one point two billion dollars. Its Yahhoo Japan stake, about eight point three billion. Its cash and securities, another six point eight billion. Together, about 46 billion. But in the last three months of 2015, the stock market valued all of Yahhoo at between 27 and 34 billion dollars."
+  },
+  {
+   "id": "b26",
+   "chapter": "5 · Worth more than itself",
+   "scene": "stakes",
+   "p": {
+    "mode": "tax",
+    "taxAt": 0.262,
+    "alignAt": 0.471,
+    "boxAt": 0.736
+   },
+   "yr": 2015,
+   "text": "Why so low? Mostly tax. Yahoo had paid little for those shares, so selling them would bring a huge tax bill. It had already booked 12.6 billion dollars of deferred tax on the Alibaba stake alone. Take that off, and the investments and cash still came to roughly what the market paid for the whole company. In other words, the market was valuing Yahoo's own web business, the part you could see, at little or nothing.",
+   "visual": "`stakes` (tax): the deferred tax slice is cut away; the remaining stack lines up with the market range; a tiny dashed box 'the web business?'",
+   "say": "Why so low? Mostly tax. Yahhoo had paid little for those shares, so selling them would bring a huge tax bill. It had already booked twelve point six billion dollars of deferred tax on the Alibaba stake alone. Take that off, and the investments and cash still came to roughly what the market paid for the whole company. In other words, the market was valuing Yahhoo's own web business, the part you could see, at little or nothing.",
+   "sfx": [
+    [
+     0.3,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "id": "b27",
+   "chapter": "5 · Worth more than itself",
+   "scene": "quote",
+   "p": {
+    "head": "9 December 2015 · the Alibaba spin-off is suspended",
+    "quote": {
+     "lines": [
+      "Among other factors, we were",
+      "concerned about the market's",
+      "perception of tax risk"
+     ],
+     "who": "Maynard Webb, chairman, Yahoo",
+     "where": "Yahoo press release, 9 December 2015 (8-K)",
+     "px": 50
+    },
+    "foot": [
+     "next: the reverse plan, separating everything except the Alibaba stake"
+    ],
+    "footAt": 0.75
+   },
+   "yr": 2015,
+   "text": "Yahoo tried to separate the Alibaba stake into its own company, without the tax. In December 2015 it suspended that plan. Its chairman, Maynard Webb, said: among other factors, we were concerned about the market's perception of tax risk.",
+   "visual": "Maynard Webb, Yahoo press release, 9 Dec 2015",
+   "say": "Yahhoo tried to separate the Alibaba stake into its own company, without the tax. In December 2015 it suspended that plan. Its chairman, Maynard Webb, said: among other factors, we were concerned about the market's perception of tax risk."
+  },
+  {
+   "id": "b28",
+   "chapter": "6 · The revolving door",
+   "scene": "ceos",
+   "p": {
+    "ats": [
+     0.093,
+     0.158,
+     0.205,
+     0.266,
+     0.385,
+     0.426,
+     0.671,
+     0.761
+    ],
+    "countAt": 0.83
+   },
+   "yr": 2012,
+   "text": "Behind all of this, the top job kept changing. Tim Koogle ran Yahoo until 2001. Terry Semel until 2007. Jerry Yang until January 2009. Carol Bartz was removed by the board in September 2011, and Tim Morse filled in. Scott Thompson started in January 2012 and resigned in May, as Yahoo settled a board fight with the hedge fund Third Point. Ross Levinsohn filled in. Then, in July 2012, Marissa Mayer arrived from Google. Counting the two stand-ins, that is seven people in the top job between 2001 and 2012.",
+   "visual": "a Gantt of chief executives on a year axis; interim terms drawn hollow",
+   "say": "Behind all of this, the top job kept changing. Tim Koo-gul ran Yahhoo until 2001. Terry Semmel until 2007. Jerry Yang until January 2009. Carol Barts was removed by the board in September 2011, and Tim Morse filled in. Scott Thompson started in January 2012 and resigned in May, as Yahhoo settled a board fight with the hedge fund Third Point. Ross Levin-son filled in. Then, in July 2012, Marissa Myer arrived from Google. Counting the two stand-ins, that is seven people in the top job between 2001 and 2012."
+  },
+  {
+   "id": "b29",
+   "chapter": "6 · The revolving door",
+   "scene": "figures",
+   "p": {
+    "head": "The Mayer years",
+    "items": [
+     {
+      "big": "$1.1bn",
+      "small": "Tumblr, bought in 2013"
+     },
+     {
+      "big": "$4.46bn",
+      "small": "2015 write-down of past acquisitions (goodwill), Tumblr included"
+     },
+     {
+      "big": "−$4.36bn",
+      "small": "net loss, 2015",
+      "hot": true
+     }
+    ],
+    "ats": [
+     0.02,
+     0.389,
+     0.842
+    ],
+    "src": "Yahoo press release, 20 May 2013; annual reports (10-K), 2015 and 2016"
+   },
+   "yr": 2015,
+   "text": "In 2013, Mayer's Yahoo bought the blogging site Tumblr for about 1.1 billion dollars. In 2015, Yahoo wrote down the value of past acquisitions, Tumblr included, by 4.46 billion dollars, and lost 4.36 billion for the year.",
+   "visual": "$1.1bn Tumblr (2013); $4.46bn goodwill write-down (2015); -$4.36bn net loss",
+   "say": "In 2013, Myer's Yahhoo bought the blogging site Tumbler for about one point one billion dollars. In 2015, Yahhoo wrote down the value of past acquisitions, Tumbler included, by four point four six billion dollars, and lost four point three six billion for the year."
+  },
+  {
+   "id": "b30",
+   "chapter": "7 · The breaches",
+   "scene": "breach",
+   "p": {
+    "step": 1,
+    "ats": [
+     0.05
+    ],
+    "bracketAt": 0.519
+   },
+   "yr": 2016,
+   "text": "Then a security problem came out, in the middle of selling the company. On the 22nd of September 2016, Yahoo said information from at least 500 million user accounts had been stolen in late 2014, by what it believed was a state-sponsored actor: names, email addresses, phone numbers, dates of birth and hashed passwords.",
+   "visual": "`breach` step 1: 500 million accounts lit; 'stolen late 2014, disclosed 22 Sep 2016'",
+   "say": "Then a security problem came out, in the middle of selling the company. On the 22nd of September 2016, Yahhoo said information from at least 500 million user accounts had been stolen in late 2014, by what it believed was a state-sponsored actor: names, email addresses, phone numbers, dates of birth and hashed passwords.",
+   "sfx": [
+    [
+     0.12,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b31",
+   "chapter": "7 · The breaches",
+   "scene": "breach",
+   "p": {
+    "step": 3,
+    "ats": [
+     0.34,
+     0.634
+    ]
+   },
+   "yr": 2017,
+   "text": "In December 2016, it disclosed a separate theft, from August 2013, of data from more than one billion accounts. And in October 2017, after the sale, Yahoo said it now believed all of its accounts had been affected: about three billion.",
+   "visual": "`breach` steps 2-3: 1 billion+, then all ~3 billion",
+   "say": "In December 2016, it disclosed a separate theft, from August 2013, of data from more than one billion accounts. And in October 2017, after the sale, Yahhoo said it now believed all of its accounts had been affected: about three billion."
+  },
+  {
+   "id": "b32",
+   "chapter": "7 · The breaches",
+   "scene": "quote",
+   "p": {
+    "head": "Yahoo annual report (10-K) for 2016 · Independent Committee",
+    "quote": {
+     "lines": [
+      "the Company's information security",
+      "team had contemporaneous knowledge",
+      "of the 2014 compromise of user accounts"
+     ],
+     "who": "Independent Committee of Yahoo's board",
+     "where": "Yahoo 10-K for 2016, filed 1 March 2017",
+     "px": 46
+    },
+    "foot": [
+     "24 April 2018: SEC penalty of $35 million",
+     "for not disclosing the 2014 breach to investors for more than two years"
+    ],
+    "footAt": 0.613
+   },
+   "yr": 2017,
+   "text": "A committee of Yahoo's board later looked at who knew what, and when. Its finding, in Yahoo's annual report: the company's information security team had contemporaneous knowledge of the 2014 compromise. In 2018, the SEC fined the company formerly known as Yahoo 35 million dollars for waiting more than two years to tell investors.",
+   "visual": "Yahoo 10-K FY2016 (Independent Committee finding); foot: SEC, 24 Apr 2018, $35m penalty",
+   "say": "A committee of Yahhoo's board later looked at who knew what, and when. Its finding, in Yahhoo's annual report: the company's information security team had contemporaneous knowledge of the 2014 compromise. In 2018, the S E C fined the company formerly known as Yahhoo 35 million dollars for waiting more than two years to tell investors."
+  },
+  {
+   "id": "b33",
+   "chapter": "8 · The sale",
+   "scene": "split",
+   "p": {
+    "mode": "split",
+    "at": 0.128,
+    "outAt": 0.592,
+    "price": 4.83
+   },
+   "yr": 2016,
+   "text": "The sale had been agreed in July 2016. Verizon would pay about 4.83 billion dollars in cash for Yahoo's operating business: the websites, email, search and advertising technology. Not included: Yahoo's cash, its stakes in Alibaba and Yahoo Japan, and some patents. Those stayed with Yahoo's shareholders.",
+   "visual": "Yahoo splits in two: operating business -> Verizon; cash, Alibaba, Yahoo Japan, patents -> stays",
+   "say": "The sale had been agreed in July 2016. Verizon would pay about four point eight three billion dollars in cash for Yahhoo's operating business: the websites, email, search and advertising technology. Not included: Yahhoo's cash, its stakes in Alibaba and Yahhoo Japan, and some patents. Those stayed with Yahhoo's shareholders."
+  },
+  {
+   "id": "b33b",
+   "chapter": "8 · The sale",
+   "scene": "split",
+   "p": {
+    "mode": "after",
+    "at": 0.0,
+    "outAt": 0.0,
+    "price": 4.83
+   },
+   "yr": 2016,
+   "text": "Notice what that means. Verizon's money went to the company, not straight to its shareholders. And what the shareholders were left holding was a company with no web business at all: just cash, and those two Asian stakes.",
+   "visual": "`split` (after): the right-hand box alone, relabelled 'what shareholders kept'"
+  },
+  {
+   "id": "b34",
+   "chapter": "8 · The sale",
+   "scene": "deal",
+   "p": {
+    "ats": [
+     0.02,
+     0.062,
+     0.193,
+     0.583,
+     0.735
+    ]
+   },
+   "yr": 2017,
+   "text": "After the breaches, the price was cut by 350 million dollars, to 4.48 billion, and the two sides agreed to share some of the breach liabilities. The sale closed on the 13th of June 2017. After the adjustments written into the contract, Verizon recorded the total price at about 4.76 billion dollars. 4.8 billion, rounded.",
+   "visual": "waterfall 4.83 -> -0.35 -> 4.48 -> closing adjustments -> 4.76 (Verizon 10-Q)",
+   "say": "After the breaches, the price was cut by 350 million dollars, to four point four eight billion, and the two sides agreed to share some of the breach liabilities. The sale closed on the 13th of June 2017. After the adjustments written into the contract, Verizon recorded the total price at about four point seven six billion dollars. four point eight billion, rounded."
+  },
+  {
+   "id": "b35",
+   "chapter": "8 · The sale",
+   "scene": "figures",
+   "p": {
+    "head": "After the sale",
+    "items": [
+     {
+      "big": "Altaba",
+      "small": "16 June 2017: Yahoo! Inc. renamed, registered as an investment fund"
+     },
+     {
+      "big": "Oath",
+      "small": "Verizon's unit combining AOL and Yahoo's business"
+     },
+     {
+      "big": "~$4.6bn",
+      "small": "Verizon's expected write-down of Oath, December 2018",
+      "hot": true
+     }
+    ],
+    "ats": [
+     0.02,
+     0.36,
+     0.686
+    ],
+    "src": "Altaba 8-K, 16 June 2017; Verizon 8-K, 11 December 2018"
+   },
+   "yr": 2018,
+   "text": "Three days later, what was left of Yahoo Incorporated changed its name to Altaba and registered as an investment fund. The brand, the websites and the people went to Verizon, which combined them with AOL in a unit called Oath. In December 2018, Verizon said it expected to write down the value of Oath by about 4.6 billion dollars.",
+   "visual": "16 Jun 2017 Yahoo Inc. -> Altaba; Oath; Dec 2018 ~$4.6bn write-down (Verizon 8-K)",
+   "say": "Three days later, what was left of Yahhoo Incorporated changed its name to Altaba and registered as an investment fund. The brand, the websites and the people went to Verizon, which combined them with A O L in a unit called Oath. In December 2018, Verizon said it expected to write down the value of Oath by about four point six billion dollars."
+  },
+  {
+   "id": "b36",
+   "chapter": "8 · The sale",
+   "scene": "ychart",
+   "p": {
+    "to": 2016,
+    "from": 1995,
+    "gat": 0.02,
+    "gspan": 0.35,
+    "labels": [
+     [
+      2008,
+      "rev"
+     ],
+     [
+      2014,
+      "ni"
+     ],
+     [
+      2000,
+      "mvh"
+     ],
+     [
+      2006,
+      "mvh"
+     ]
+    ],
+    "full": true
+   },
+   "yr": 2016,
+   "text": "Here is the whole record from the filings. Revenue climbed to 7.2 billion dollars in 2008, then drifted to about 5 billion. Profit swung with one-off events: the record year, 2014, was mostly the Alibaba share sale. And the market value never came close to its January 2000 peak again. The best it managed, in 2006, was about half.",
+   "visual": "1996-2016 revenue, net income and market value ranges",
+   "say": "Here is the whole record from the filings. Revenue climbed to seven point two billion dollars in 2008, then drifted to about 5 billion. Profit swung with one-off events: the record year, 2014, was mostly the Alibaba share sale. And the market value never came close to its January 2000 peak again. The best it managed, in 2006, was about half."
+  },
+  {
+   "id": "b37",
+   "chapter": "9 · What remains",
+   "scene": "altaba",
+   "p": {
+    "preAt": 0.234,
+    "postAt": 0.376,
+    "totAt": 0.52,
+    "leftAt": 0.667
+   },
+   "yr": 2025,
+   "text": "Altaba sold or otherwise disposed of its investments, and in October 2019 it formally dissolved. It paid out 51 dollars 50 cents a share in September 2019, and another 22 dollars 38 cents in instalments by May 2025. About 74 dollars a share, roughly 38 billion dollars in all. At the end of 2025, it still held about 838 million dollars, much of it money it expects back from the tax authorities, while it winds up.",
+   "visual": "stacked per-share distributions 51.50 + 22.38; remaining NAV $1.61; total ~$38bn (N-CSR)"
+  },
+  {
+   "id": "b38",
+   "chapter": "9 · What remains",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "13 JUNE 2017",
+      "t": "Verizon owns Yahoo's business",
+      "s": "combined with AOL as Oath"
+     },
+     {
+      "d": "1 SEPTEMBER 2021",
+      "t": "Sold to Apollo funds",
+      "s": "$4.3bn cash + $750m preferred · Verizon keeps 10%"
+     },
+     {
+      "d": "TODAY",
+      "t": "Runs as Yahoo",
+      "s": "privately owned"
+     }
+    ],
+    "hl": [
+     1
+    ],
+    "ats": [
+     0.02,
+     0.136,
+     0.796
+    ],
+    "src": "Verizon 10-Q, quarter to 30 September 2021; press reports of the new name"
+   },
+   "yr": 2021,
+   "text": "And the Yahoo you can still open today? In September 2021, Verizon sold its media business, Yahoo and AOL together, to funds managed by Apollo: 4.3 billion dollars in cash, 750 million in preferred units, and Verizon kept 10 percent. The business now runs under the Yahoo name, privately owned.",
+   "visual": "Jun 2017 Verizon (Oath) -> Sep 2021 Apollo funds ($4.3bn cash + $750m preferred + 10% kept)",
+   "say": "And the Yahhoo you can still open today? In September 2021, Verizon sold its media business, Yahhoo and A O L together, to funds managed by Apollo: four point three billion dollars in cash, 750 million in preferred units, and Verizon kept 10 percent. The business now runs under the Yahhoo name, privately owned."
+  },
+  {
+   "id": "b39",
+   "chapter": "9 · What remains",
+   "scene": "valuebars",
+   "p": {
+    "head": "Side by side",
+    "max": 130,
+    "bars": [
+     {
+      "v": 126.92,
+      "txt": "$127bn",
+      "label": "Peak market value",
+      "sub": "Jan 2000, our estimate"
+     },
+     {
+      "v": 4.761,
+      "txt": "$4.8bn",
+      "label": "The web business",
+      "sub": "sold to Verizon, 2017",
+      "hot": true
+     },
+     {
+      "v": 38.38,
+      "txt": "~$38bn",
+      "label": "Paid out by Altaba",
+      "sub": "2019-2025, from the investments"
+     }
+    ],
+    "ats": [
+     0.097,
+     0.338,
+     0.509
+    ],
+    "foot": "Market value: our estimate (closing price x shares, 10-K). Sale: Verizon 10-Q. Payouts: Altaba N-CSR (per-share distributions x shares)."
+   },
+   "yr": 2025,
+   "text": "Put it side by side. The stock market's peak: about 127 billion dollars. The web business: about 4.8 billion. And the investments Yahoo made along the way: roughly 38 billion dollars paid out to shareholders, so far.",
+   "visual": "three bars, peak market value / sale price / Altaba distributions",
+   "say": "Put it side by side. The stock market's peak: about 127 billion dollars. The web business: about four point eight billion. And the investments Yahhoo made along the way: roughly 38 billion dollars paid out to shareholders, so far."
+  },
+  {
+   "id": "b40",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "px": 36,
+    "items": [
+     "Market values: our estimates, price range x shares at the start of each year",
+     "Most years: trading highs and lows, not closing prices",
+     "Revenue before 2002 restated for mergers; from 2010 search revenue counted net",
+     "Talks to buy Google (1998, 2002): accounts disagree, left out",
+     "Facebook offer: press reports, not a filing",
+     "Decisions and results, not motives"
+    ]
+   },
+   "yr": 2026,
+   "text": "Some limits. Market values are our own estimates: the highest and lowest share price in each annual report, times the shares outstanding at the start of that year. For most years those are trading prices, not closing prices. Revenue before 2002 is as restated for later mergers, and from 2010 Yahoo reported only its share of Microsoft's search revenue. Accounts of talks to buy Google outright, in 1998 and 2002, disagree on the numbers, so we left them out. The Facebook offer comes from press reports, not a filing. And the reasons behind a decision are harder to prove than the decision itself.",
+   "visual": "numbered limits",
+   "say": "Some limits. Market values are our own estimates: the highest and lowest share price in each annual report, times the shares outstanding at the start of that year. For most years those are trading prices, not closing prices. Revenue before 2002 is as restated for later mergers, and from 2010 Yahhoo reported only its share of Microsoft's search revenue. Accounts of talks to buy Google outright, in nineteen ninety-eight and 2002, disagree on the numbers, so we left them out. The Facebook offer comes from press reports, not a filing. And the reasons behind a decision are harder to prove than the decision itself."
+  },
+  {
+   "id": "b41",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "px": 40,
+    "items": [
+     "The front door was built by hand; the search behind it was rented",
+     "Its best investments ended up worth more than Yahoo",
+     "A breach known in 2014 cut the price by $350 million"
+    ]
+   },
+   "yr": 2026,
+   "text": "Three things. First, Yahoo built the web's front door by hand, and rented the search that replaced it. Second, its best investments, Alibaba and Yahoo Japan, ended up worth more than the company that made them. Third, its security team knew about the 2014 theft at the time, and the price was cut by 350 million dollars after it came out.",
+   "visual": "three numbered points",
+   "say": "Three things. First, Yahhoo built the web's front door by hand, and rented the search that replaced it. Second, its best investments, Alibaba and Yahhoo Japan, ended up worth more than the company that made them. Third, its security team knew about the 2014 theft at the time, and the price was cut by 350 million dollars after it came out."
+  },
+  {
+   "id": "b42",
+   "chapter": "Three things",
+   "scene": "endcard",
+   "p": {},
+   "yr": 2026,
+   "text": "This is Where They Fell: tech companies, told through the decisions they made and the numbers that followed. Every number in this video comes from a filing or a named source, listed in the description. If you want the next company's story, subscribe to Where They Fell.",
+   "visual": "channel name, space for end-screen elements; one ask: subscribe"
+  }
+ ]
+}

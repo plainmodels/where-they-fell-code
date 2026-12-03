@@ -1,0 +1,17 @@
+[
+ {"id": "short1_msft_offer", "title": "Microsoft offered $44.6 billion for Yahoo. Yahoo said no.",
+  "head": ["Microsoft offered $44.6bn.", "Yahoo said no."], "beats": ["b17", "b18", "b19"], "sx": 120, "sw": 1680,
+  "tag": "Full story: how a $127 billion company sold for $4.8 billion",
+  "thumb": {"big": ["$44.6 BILLION", "REJECTED"], "small": "Microsoft's offer for Yahoo, February 2008", "beat": "b17", "at": 0.6},
+  "description": "On 1 February 2008 Microsoft offered $31 a share for Yahoo, about $44.6 billion, 62% above the previous close (Microsoft press release). Yahoo's board said the offer substantially undervalued Yahoo, ending its list with 'our substantial unconsolidated investments' (Yahoo, 11 Feb 2008). On 3 May 2008 Steve Ballmer withdrew it. From the full video on Where They Fell. #yahoo #microsoft #techhistory\n\nSubscribe: https://www.youtube.com/@WhereTheyFell?sub_confirmation=1"},
+ {"id": "short2_worth_less", "title": "Yahoo was worth less than the shares it owned",
+  "head": ["Yahoo was worth less", "than its own investments."], "beats": ["b25", "b26"], "sx": 120, "sw": 1680,
+  "tag": "Full story: how a $127 billion company sold for $4.8 billion",
+  "thumb": {"big": ["WORTH LESS", "THAN ITS STAKES"], "small": "Yahoo at the end of 2015, from its own 10-K", "beat": "b26", "at": 0.97},
+  "description": "At the end of 2015 Yahoo's Alibaba shares were valued at $31.2 billion, its Yahoo Japan stake at about $8.3 billion, and its cash and securities at $6.8 billion (Yahoo 10-K). In the last three months of 2015 the stock market valued all of Yahoo at about $27-34 billion (our estimate from the 10-K's price range). Take off the $12.6 billion of deferred tax on the Alibaba stake and the web business was worth little or nothing. From the full video on Where They Fell. #yahoo #alibaba #business\n\nSubscribe: https://www.youtube.com/@WhereTheyFell?sub_confirmation=1"},
+ {"id": "short3_breach", "title": "500 million, then 1 billion, then every Yahoo account",
+  "head": ["500 million accounts.", "Then all 3 billion."], "beats": ["b30", "b31"], "sx": 120, "sw": 1680,
+  "tag": "Full story: how a $127 billion company sold for $4.8 billion",
+  "thumb": {"big": ["3 BILLION", "ACCOUNTS"], "small": "Yahoo's data breaches, disclosed 2016-2017", "beat": "b31", "at": 0.98},
+  "description": "On 22 September 2016, in the middle of its sale to Verizon, Yahoo said data from at least 500 million accounts had been stolen in late 2014. In December 2016 it disclosed a separate 2013 theft affecting more than one billion accounts; in October 2017 it said all of its roughly three billion accounts had been affected (Yahoo and Oath press releases, SEC filings). From the full video on Where They Fell. #yahoo #databreach #techhistory\n\nSubscribe: https://www.youtube.com/@WhereTheyFell?sub_confirmation=1"}
+]
