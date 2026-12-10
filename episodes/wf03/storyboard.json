@@ -1,0 +1,1054 @@
+{
+ "episode": "wf03",
+ "title": "Nokia: How a €300 Billion Phone Giant Sold Its Phones for €5.4 Billion",
+ "case": "CASE 03 · NOKIA",
+ "voice": "am_puck",
+ "lang": "en-us",
+ "speed": 1.1,
+ "gap": 0.5,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "coldopen",
+   "p": {
+    "hi": "~€300bn",
+    "lo": "€5.4bn"
+   },
+   "yr": 2000,
+   "text": "You probably owned a Nokia. It was worth 300 billion euros, but it lost the smartphone race and sold its phones for 5.4 billion. Why?",
+   "visual": "a generic keypad phone (no logo) draws itself; '~€300bn' (2000), then '€5.4bn' (2013); the phone is handed across a line",
+   "say": "You probably owned a Nokia. It was worth 300 billion euros, but it lost the smartphone race and sold its phones for five point four billion. Why?",
+   "sfx": [
+    [
+     0.05,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "teaser",
+   "p": {
+    "phoneAt": 0.069,
+    "barsAt": 0.37
+   },
+   "yr": 2015,
+   "text": "The twist: Nokia survived. The phones did not. About fifteen months after buying them, Microsoft wrote down 7.5 billion dollars on the business. Our numbers: at its highest quoted share price, in 2000, the stock market valued Nokia at about 300 billion euros. In 2013, Microsoft agreed to pay 5.44 billion euros for its phones and a licence to its patents. The sources are in the description.",
+   "visual": "payoff card first (Nokia today: networks, €19.9bn sales 2025 / the phones: $7.5bn written down by Microsoft, 2015), then the two value bars ~€302bn vs €5.44bn",
+   "say": "The twist: Nokia survived. The phones did not. About fifteen months after buying them, Microsoft wrote down seven point five billion dollars on the business. Our numbers: at its highest quoted share price, in 2000, the stock market valued Nokia at about 300 billion euros. In 2013, Microsoft agreed to pay five point four four billion euros for its phones and a license to its patents. The sources are in the description."
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "kicker": "CASE 03",
+    "title": [
+     "Nokia: how a €300 billion",
+     "phone giant sold its phones",
+     "for €5.4 billion"
+    ],
+    "sub": "and why the company itself is still here"
+   },
+   "yr": 2013,
+   "text": "So how did the company that sold more phones than anyone end up selling them? And what is Nokia now?",
+   "visual": "title card",
+   "gap": 0.8
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "A chain of decisions",
+    "px": 42,
+    "items": [
+     "The rise to the top",
+     "Smartphones, before the iPhone",
+     "The iPhone and Android years",
+     "The burning platform",
+     "The sale, and what Microsoft did with it",
+     "What Nokia is today"
+    ]
+   },
+   "yr": 2026,
+   "text": "We will take it as a chain of decisions. The rise to the top. The smartphones it made before the iPhone. The iPhone and Android years. The burning platform. The sale. What Microsoft did with it. And what Nokia is today. All along, we use the company's own numbers, from its annual reports.",
+   "visual": "seven chapters"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · The biggest phone maker",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "1865",
+      "t": "A wood pulp mill",
+      "s": "beside the Nokia river, Finland"
+     },
+     {
+      "d": "1967",
+      "t": "Nokia Corporation",
+      "s": "merged with rubber and cable works"
+     },
+     {
+      "d": "LATE 1990s",
+      "t": "Phones and networks",
+      "s": "almost all of its sales"
+     }
+    ],
+    "hl": [
+     2
+    ],
+    "ats": [
+     0.02,
+     0.249,
+     0.607
+    ],
+    "src": "Nokia 20-F for 2003 (history); Nokia Annual Report 1998 (business groups)"
+   },
+   "yr": 1990,
+   "text": "Nokia began as a wood pulp mill, founded in 1865 beside the Nokia river in Finland. The company we know was formed in 1967, when it merged with a rubber works that made boots and tyres, and a cable works. By the late 1990s, almost all of its sales came from two businesses: mobile phones, and the network equipment that phones connect to.",
+   "visual": "1865 pulp mill / 1967 merger (rubber, cable) / 1990s phones + networks (20-F 2003)",
+   "say": "Nokia began as a wood pulp mill, founded in eighteen sixty-five beside the Nokia river in Finland. The company we know was formed in nineteen sixty-seven, when it merged with a rubber works that made boots and tires, and a cable works. By the late nineteen nineties, almost all of its sales came from two businesses: mobile phones, and the network equipment that phones connect to."
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · The biggest phone maker",
+   "scene": "phones1998",
+   "p": {
+    "market": 163,
+    "units": 40.8,
+    "litAt": 0.02,
+    "bigAt": 0.471,
+    "quoteAt": 0.875
+   },
+   "yr": 1998,
+   "text": "In 1998, Nokia sold 40.8 million phones, out of a market it estimated at 163 million. About a quarter of all the phones sold in the world. It said that made it the world's largest manufacturer of mobile phones, and its later annual reports called it, quote, a position Nokia has held since 1998.",
+   "visual": "163 phone icons, 41 lit red; counter 40.8 million; 'world's largest' (Annual Report 1998)",
+   "say": "In nineteen ninety-eight, Nokia sold forty point eight million phones, out of a market it estimated at 163 million. About a quarter of all the phones sold in the world. It said that made it the world's largest manufacturer of mobile phones, and its later annual reports called it, quote, a position Nokia has held since nineteen ninety-eight.",
+   "sfx": [
+    [
+     0.6,
+     "tick"
+    ]
+   ]
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · The biggest phone maker",
+   "scene": "nchart",
+   "p": {
+    "to": 2000,
+    "gat": 0.16,
+    "gspan": 0.35,
+    "mvAt": 9,
+    "labels": [
+     [
+      1998,
+      "units"
+     ],
+     [
+      1999,
+      "units"
+     ],
+     [
+      2000,
+      "units"
+     ],
+     [
+      1998,
+      "share"
+     ],
+     [
+      2000,
+      "share"
+     ]
+    ],
+    "card": [
+     "net sales",
+     "€13.3bn → €30.4bn",
+     "1998 → 2000 (Annual Report 1998; 20-F 2003)"
+    ],
+    "cardAt": 0.655
+   },
+   "yr": 2000,
+   "text": "Then it doubled, and kept going. 78.5 million phones in 1999. 128 million in 2000, about 32 percent of the market by Nokia's estimate. Net sales went from 13.3 billion euros in 1998 to 30.4 billion in 2000.",
+   "visual": "phones-sold bars 1998-2000 with share labels",
+   "say": "Then it doubled, and kept going. seventy-eight point five million phones in nineteen ninety-nine. 128 million in 2000, about 32 percent of the market by Nokia's estimate. Net sales went from thirteen point three billion euros in nineteen ninety-eight to thirty point four billion in 2000."
+  },
+  {
+   "id": "b08",
+   "chapter": "1 · The biggest phone maker",
+   "scene": "nchart",
+   "p": {
+    "to": 2000,
+    "from": 2000,
+    "mvAt": 0.05,
+    "peak": true,
+    "peakAt": 0.189,
+    "labels": [
+     [
+      1998,
+      "units"
+     ],
+     [
+      1999,
+      "units"
+     ],
+     [
+      2000,
+      "units"
+     ]
+    ],
+    "card": [
+     "2000",
+     "~10x its sales",
+     "~€302bn value vs €30.4bn net sales"
+    ],
+    "cardAt": 0.852
+   },
+   "yr": 2000,
+   "text": "And here is what the stock market made of it. At its highest quoted share price, in the second quarter of 2000, Nokia was worth about 300 billion euros, by our estimate: share price times shares outstanding. About ten times its sales that year.",
+   "visual": "market value range bars 1998-2000; peak stamped ~€302bn",
+   "sfx": [
+    [
+     0.5,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b09",
+   "chapter": "1 · The biggest phone maker",
+   "scene": "nchart",
+   "p": {
+    "to": 2002,
+    "from": 2000,
+    "gat": 0.08,
+    "gspan": 0.3,
+    "labels": [
+     [
+      2001,
+      "mvl"
+     ],
+     [
+      2001,
+      "share"
+     ],
+     [
+      2002,
+      "share"
+     ]
+    ],
+    "hl": [
+     2001
+    ]
+   },
+   "yr": 2001,
+   "text": "Then the telecoms bubble burst. At its low in 2001, the market value was down to about 67 billion euros. But Nokia's phone business kept growing. Its own estimate of its market share went from 32 percent in 2000 to 38 percent in 2002.",
+   "visual": "2001-2002; the market-value bar's low end drops; share labels 37%, 38%"
+  },
+  {
+   "id": "b10",
+   "chapter": "1 · The biggest phone maker",
+   "scene": "nchart",
+   "p": {
+    "to": 2008,
+    "from": 2002,
+    "gat": 0.05,
+    "gspan": 0.6,
+    "labels": [
+     [
+      2005,
+      "units"
+     ],
+     [
+      2007,
+      "units"
+     ],
+     [
+      2008,
+      "units"
+     ],
+     [
+      2008,
+      "share"
+     ]
+    ],
+    "hl": [
+     2008
+    ],
+    "card": [
+     "2007",
+     "€7.99bn",
+     "record operating profit (20-F 2008)"
+    ],
+    "cardAt": 0.328
+   },
+   "yr": 2008,
+   "text": "Through the mid-2000s, the phones kept coming. 265 million in 2005. 437 million in 2007, when Nokia's operating profit hit a record 8 billion euros. And in 2008, 468 million phones, 39 percent of the world's, by Nokia's estimate. That was the peak, in units and in share.",
+   "visual": "phones-sold bars to 2008; share 39% stamped; card 'record operating profit 2007: €7.99bn'",
+   "say": "Through the mid two thousands, the phones kept coming. 265 million in 2005. 437 million in 2007, when Nokia's operating profit hit a record 8 billion euros. And in 2008, 468 million phones, 39 percent of the world's, by Nokia's estimate. That was the peak, in units and in share."
+  },
+  {
+   "id": "b11",
+   "chapter": "2 · Smartphones, before the iPhone",
+   "scene": "bars",
+   "p": {
+    "head": "Nokia smartphones shipped",
+    "kicker": "what Nokia called 'converged devices'",
+    "max": 50,
+    "bars": [
+     {
+      "v": 28.5,
+      "txt": "28.5m",
+      "label": "2005",
+      "sub": "Nokia 20-F 2005"
+     },
+     {
+      "v": 39.0,
+      "txt": "39m",
+      "label": "2006",
+      "sub": "the year before the iPhone",
+      "hot": true
+     }
+    ],
+    "ats": [
+     0.589,
+     0.781
+    ],
+    "foot": "Nokia 20-F for 2005 ('28.5 million smartphones') and 2006 ('39 million converged devices')."
+   },
+   "yr": 2006,
+   "text": "It is easy to forget that Nokia sold smartphones first. It called them converged devices: phones that were also small computers. In 2005, it shipped 28.5 million of them. In 2006, the year before the iPhone, 39 million.",
+   "visual": "bars of Nokia smartphones shipped, 2005 and 2006",
+   "say": "It is easy to forget that Nokia sold smartphones first. It called them converged devices: phones that were also small computers. In 2005, it shipped twenty-eight point five million of them. In 2006, the year before the iPhone, 39 million."
+  },
+  {
+   "id": "b12",
+   "chapter": "2 · Smartphones, before the iPhone",
+   "scene": "symbian",
+   "p": {
+    "stackAt": 0.02,
+    "licAt": 0.259,
+    "cardAt": 0.669,
+    "pct": 50
+   },
+   "yr": 2007,
+   "text": "They ran software called S60, on an operating system called Symbian. Nokia licensed it to other phone makers too, and called it the world's leading smartphone software platform. By Nokia's own estimate, in 2007 it sold about half of all the smartphones in the world.",
+   "visual": "a keypad phone; a stack of software versions; card 'about 50% of smartphones, 2007 (Nokia est.)'",
+   "say": "They ran software called S sixty, on an operating system called Simbian. Nokia licensed it to other phone makers too, and called it the world's leading smartphone software platform. By Nokia's own estimate, in 2007 it sold about half of all the smartphones in the world."
+  },
+  {
+   "id": "b13",
+   "chapter": "3 · The iPhone and Android years",
+   "scene": "rivals",
+   "p": {
+    "appleAt": 0.0,
+    "androidAt": 0.288
+   },
+   "yr": 2007,
+   "text": "In June 2007, Apple began shipping the iPhone: one big touchscreen, almost no keys. The next year, Google was offering Android: free, open-source software that any phone maker could put on its phones. Two new kinds of competitor. One sold a whole experience. The other gave the software away.",
+   "visual": "a generic keypad phone, then a generic all-screen phone, then many all-screen phones with one shared label 'free software'",
+   "say": "In June 2007, Apple began shipping the iPhone: one big touchscreen, almost no keys. The next year, Google was offering Android: free, open source software that any phone maker could put on its phones. Two new kinds of competitor. One sold a whole experience. The other gave the software away."
+  },
+  {
+   "id": "b14",
+   "chapter": "3 · The iPhone and Android years",
+   "scene": "nchart",
+   "p": {
+    "to": 2007,
+    "from": 2002,
+    "mvAt": 0.05,
+    "gat": 0.02,
+    "gspan": 0.25,
+    "labels": [
+     [
+      2002,
+      "mvh"
+     ],
+     [
+      2007,
+      "mvh"
+     ]
+    ],
+    "hl": [
+     2007
+    ]
+   },
+   "yr": 2007,
+   "text": "At first, the stock market was not worried. In the last three months of 2007, after the iPhone went on sale, Nokia's shares reached their highest price since early 2002. At that high, the company was worth about 113 billion euros.",
+   "visual": "market value range 2003-2007; the 2007 high labelled ~€113bn"
+  },
+  {
+   "id": "b15",
+   "chapter": "3 · The iPhone and Android years",
+   "scene": "bars",
+   "p": {
+    "head": "Nokia's share of smartphones sold, its own estimate",
+    "max": 60,
+    "bars": [
+     {
+      "v": 52.0,
+      "txt": "52%",
+      "label": "2007",
+      "sub": "60.5m smartphones"
+     },
+     {
+      "v": 38.0,
+      "txt": "38%",
+      "label": "2008",
+      "sub": "60.6m smartphones",
+      "hot": true
+     }
+    ],
+    "ats": [
+     0.368,
+     0.484
+    ],
+    "foot": "Nokia 20-F for 2008: smartphone (converged device) market share 52% in 2007, 38% in 2008; volumes 60.5m and 60.6m."
+   },
+   "yr": 2008,
+   "text": "The warning was in the smartphone numbers. Nokia's own estimate of its share of smartphones fell from 52 percent in 2007 to 38 percent in 2008. In 2008 it shipped 60.6 million smartphones, the same as the year before, while the market grew around it.",
+   "visual": "two bars 52% -> 38% (Nokia est.); foot: 60.5m (2007) -> 60.6m (2008)",
+   "say": "The warning was in the smartphone numbers. Nokia's own estimate of its share of smartphones fell from 52 percent in 2007 to 38 percent in 2008. In 2008 it shipped sixty point six million smartphones, the same as the year before, while the market grew around it."
+  },
+  {
+   "id": "b16",
+   "chapter": "3 · The iPhone and Android years",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "DECEMBER 2008",
+      "t": "Nokia buys all of Symbian Ltd",
+      "s": "the company behind Symbian OS"
+     },
+     {
+      "d": "2008-2009",
+      "t": "The Symbian Foundation",
+      "s": "software for every maker, royalty free"
+     }
+    ],
+    "hl": [
+     1
+    ],
+    "ats": [
+     0.02,
+     0.422
+    ],
+    "src": "Nokia 20-F for 2008"
+   },
+   "yr": 2008,
+   "text": "Nokia's answer was to double down on Symbian. In December 2008, it bought full ownership of Symbian Limited, and set up a foundation to give the software away to other phone makers, royalty free. The same idea as Android: free software for every phone maker.",
+   "visual": "Dec 2008 Nokia buys all of Symbian Ltd / Symbian Foundation, royalty-free (20-F 2008)",
+   "say": "Nokia's answer was to double down on Simbian. In December 2008, it bought full ownership of Simbian Limited, and set up a foundation to give the software away to other phone makers, royalty free. The same idea as Android: free software for every phone maker."
+  },
+  {
+   "id": "b17",
+   "chapter": "3 · The iPhone and Android years",
+   "scene": "nchart",
+   "p": {
+    "to": 2009,
+    "from": 2008,
+    "gat": 0.05,
+    "gspan": 0.2,
+    "labels": [
+     [
+      2008,
+      "units"
+     ],
+     [
+      2009,
+      "units"
+     ],
+     [
+      2009,
+      "mvl"
+     ]
+    ],
+    "hl": [
+     2009
+    ],
+    "card": [
+     "operating profit",
+     "€8.0bn → €1.2bn",
+     "2007 → 2009; net sales €51.1bn → €41.0bn"
+    ],
+    "cardAt": 0.103
+   },
+   "yr": 2009,
+   "text": "Then the money turned. Net sales fell from 51.1 billion euros in 2007 to 41 billion in 2009. Operating profit, from 8 billion to 1.2 billion. And at its low in 2009, the market valued all of Nokia at under 25 billion euros.",
+   "visual": "2008-2009; card 'operating profit €7.99bn (2007) -> €1.20bn (2009)'",
+   "say": "Then the money turned. Net sales fell from fifty-one point one billion euros in 2007 to 41 billion in 2009. Operating profit, from 8 billion to one point two billion. And at its low in 2009, the market valued all of Nokia at under 25 billion euros."
+  },
+  {
+   "id": "b18",
+   "chapter": "4 · The burning platform",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "2008-2010",
+      "t": "President, Microsoft Business Division",
+      "s": "Stephen Elop"
+     },
+     {
+      "d": "21 SEPTEMBER 2010",
+      "t": "Nokia's chief executive",
+      "s": "hired from Microsoft"
+     }
+    ],
+    "hl": [
+     1
+    ],
+    "ats": [
+     0.05,
+     0.3
+    ],
+    "src": "Nokia 20-F for 2010 (board and management biographies; service contract)"
+   },
+   "yr": 2010,
+   "text": "In September 2010, Nokia hired a new chief executive from outside: Stephen Elop, who had been running Microsoft's Business Division.",
+   "visual": "21 Sep 2010 Stephen Elop CEO (from Microsoft Business Division, 2008-2010) (20-F 2010)",
+   "say": "In September 2010, Nokia hired a new chief executive from outside: Stephen Ee-lop, who had been running Microsoft's Business Division."
+  },
+  {
+   "id": "b19",
+   "chapter": "4 · The burning platform",
+   "scene": "quote",
+   "p": {
+    "head": "8 February 2011 · Stephen Elop to Nokia staff",
+    "quote": {
+     "lines": [
+      "We too, are standing on a “burning platform” …",
+      "The first iPhone shipped in 2007,",
+      "and we still don’t have a product",
+      "that is close to their experience."
+     ],
+     "who": "Stephen Elop, President and CEO, Nokia",
+     "where": "internal memo, as published by Engadget (8 Feb) and The Wall Street Journal (9 Feb 2011)",
+     "px": 44,
+     "hot": [
+      0
+     ]
+    },
+    "foot": [
+     "a memo to staff, leaked to the press; not a Nokia filing"
+    ],
+    "footAt": 0.05
+   },
+   "yr": 2011,
+   "text": "Less than five months later, he wrote to his staff. The memo, published by Engadget and The Wall Street Journal, compared Nokia to a man on a burning oil platform, who had to jump into the sea. Elop wrote: we too, are standing on a burning platform. And: the first iPhone shipped in 2007, and we still don't have a product that is close to their experience.",
+   "visual": "Stephen Elop, memo to Nokia staff, 8 Feb 2011 (as published by Engadget and The Wall Street Journal)",
+   "say": "Less than five months later, he wrote to his staff. The memo, published by En-gadget and The Wall Street Journal, compared Nokia to a man on a burning oil platform, who had to jump into the sea. Ee-lop wrote: we too, are standing on a burning platform. And: the first iPhone shipped in 2007, and we still don't have a product that is close to their experience.",
+   "sfx": [
+    [
+     0.1,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b20",
+   "chapter": "4 · The burning platform",
+   "scene": "jump",
+   "p": {
+    "jumpAt": 0.185,
+    "cardAt": 0.753,
+    "more": 150
+   },
+   "yr": 2011,
+   "text": "Three days after the memo, on the 11th of February 2011, Nokia announced its jump. It would adopt Microsoft's Windows Phone as its primary smartphone platform, licensed from Microsoft. Symbian would be wound down over a transition, and Nokia expected to sell about 150 million more Symbian phones on the way.",
+   "visual": "Symbian box fades; arrow to a box 'Windows Phone (licensed from Microsoft)'; card '~150 million more Symbian phones expected'",
+   "say": "Three days after the memo, on the 11th of February 2011, Nokia announced its jump. It would adopt Microsoft's Windows Phone as its primary smartphone platform, licensed from Microsoft. Simbian would be wound down over a transition, and Nokia expected to sell about 150 million more Simbian phones on the way."
+  },
+  {
+   "id": "b21",
+   "chapter": "4 · The burning platform",
+   "scene": "bars",
+   "p": {
+    "head": "Nokia's smartphone unit: devices sold",
+    "kicker": "Smart Devices (Symbian, MeeGo and, from late 2011, Lumia with Windows Phone)",
+    "max": 120,
+    "bars": [
+     {
+      "v": 103.6,
+      "txt": "103.6m",
+      "label": "2010"
+     },
+     {
+      "v": 77.3,
+      "txt": "77.3m",
+      "label": "2011"
+     },
+     {
+      "v": 35.1,
+      "txt": "35.1m",
+      "label": "2012",
+      "hot": false,
+      "part": {
+       "v": 13.4,
+       "txt": "13.4m",
+       "label": "Lumia (Windows Phone)"
+      }
+     }
+    ],
+    "x1": 1300,
+    "ats": [
+     0.479,
+     0.588,
+     0.68
+    ],
+    "partAt": 0.757,
+    "foot": "Nokia 20-F for 2011 and 2012: Smart Devices volumes; 13.4 million Lumia devices shipped in 2012."
+   },
+   "yr": 2012,
+   "text": "That is not what happened. Nokia's annual report for 2011 says demand for Symbian phones began to deteriorate. Its smartphone unit sold 103.6 million devices in 2010, 77.3 million in 2011, and 35.1 million in 2012. Only 13.4 million of those were the new Windows phones, called Lumia.",
+   "visual": "bars 103.6 -> 77.3 -> 35.1 (Smart Devices units); the 2012 bar split: Lumia 13.4m",
+   "say": "That is not what happened. Nokia's annual report for 2011 says demand for Simbian phones began to deteriorate. Its smartphone unit sold one hundred and three point six million devices in 2010, seventy-seven point three million in 2011, and thirty-five point one million in 2012. Only thirteen point four million of those were the new Windows phones, called Loo-mia."
+  },
+  {
+   "id": "b22",
+   "chapter": "4 · The burning platform",
+   "scene": "nchart",
+   "p": {
+    "to": 2012,
+    "from": 2009,
+    "gat": 0.03,
+    "gspan": 0.3,
+    "labels": [
+     [
+      2010,
+      "share"
+     ],
+     [
+      2011,
+      "share"
+     ],
+     [
+      2012,
+      "share"
+     ]
+    ],
+    "hl": [
+     2011,
+     2012
+    ],
+    "card": [
+     "operating loss",
+     "−€1.07bn, −€2.30bn",
+     "2011 and 2012 (20-F 2012)"
+    ],
+    "cardAt": 0.647
+   },
+   "yr": 2012,
+   "text": "Its share of all phones fell with it: 32 percent in 2010, 26 percent in 2011, by Nokia's estimate, and 21 percent in 2012, by an analyst's estimate that Nokia quoted. The company lost 1.1 billion euros at the operating level in 2011, and 2.3 billion in 2012.",
+   "visual": "share labels 2010-2012 (2012 hollow: Strategy Analytics, quoted by Nokia); card 'operating loss 2011 −€1.07bn, 2012 −€2.30bn'",
+   "say": "Its share of all phones fell with it: 32 percent in 2010, 26 percent in 2011, by Nokia's estimate, and 21 percent in 2012, by an analyst's estimate that Nokia quoted. The company lost one point one billion euros at the operating level in 2011, and two point three billion in 2012."
+  },
+  {
+   "id": "b23",
+   "chapter": "4 · The burning platform",
+   "scene": "nchart",
+   "p": {
+    "to": 2012,
+    "from": 2012,
+    "labels": [
+     [
+      2012,
+      "mvl"
+     ]
+    ],
+    "hl": [
+     2012
+    ]
+   },
+   "yr": 2012,
+   "text": "And here is the low point. In the third quarter of 2012, at Nokia's lowest share price, the stock market valued the whole company, its network business included, at about 4.9 billion euros.",
+   "visual": "2010-2012 market value bars; the 2012 low end labelled ~€4.9bn",
+   "say": "And here is the low point. In the third quarter of 2012, at Nokia's lowest share price, the stock market valued the whole company, its network business included, at about four point nine billion euros.",
+   "sfx": [
+    [
+     0.4,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b24",
+   "chapter": "5 · The sale",
+   "scene": "deal",
+   "p": {
+    "ats": [
+     0.161,
+     0.453,
+     0.64,
+     0.742
+    ],
+    "low": 4.93
+   },
+   "yr": 2013,
+   "text": "In September 2013, Nokia and Microsoft announced a deal. Microsoft would pay 3.79 billion euros for substantially all of Nokia's Devices and Services business, and 1.65 billion euros for a ten-year licence to Nokia's patents. 5.44 billion euros in all, in cash. More than the whole of Nokia had been worth on the stock market at its low, a year earlier.",
+   "visual": "two blocks 3.79 + 1.65 = 5.44 (joint press release); a dashed line at the 2012 low ~€4.9bn",
+   "say": "In September 2013, Nokia and Microsoft announced a deal. Microsoft would pay three point seven nine billion euros for substantially all of Nokia's Devices and Services business, and one point six five billion euros for a ten year license to Nokia's patents. five point four four billion euros in all, in cash. More than the whole of Nokia had been worth on the stock market at its low, a year earlier.",
+   "sfx": [
+    [
+     0.05,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b25",
+   "chapter": "5 · The sale",
+   "scene": "split",
+   "p": {
+    "mode": "to",
+    "at": 0.082,
+    "footAt": 0.444,
+    "sales": 14.9,
+    "nsn": 1.7
+   },
+   "yr": 2013,
+   "text": "Here is what Microsoft got: the smartphones and the basic mobile phones, the design team, the factories, sales and marketing, and about 32,000 people. Those operations had brought in about 14.9 billion euros in 2012, almost half of Nokia's sales. Microsoft took the Lumia and Asha names, and a licence to put the Nokia name on basic phones.",
+   "visual": "`split` (to Microsoft): list; foot '€14.9bn of 2012 sales, almost 50%'",
+   "say": "Here is what Microsoft got: the smartphones and the basic mobile phones, the design team, the factories, sales and marketing, and about thirty-two thousand people. Those operations had brought in about fourteen point nine billion euros in 2012, almost half of Nokia's sales. Microsoft took the Loo-mia and Ah-sha names, and a license to put the Nokia name on basic phones."
+  },
+  {
+   "id": "b26",
+   "chapter": "5 · The sale",
+   "scene": "split",
+   "p": {
+    "mode": "stays",
+    "outAt": 0.02,
+    "elopAt": 0.674,
+    "sales": 14.9,
+    "nsn": 1.7
+   },
+   "yr": 2013,
+   "text": "What Nokia kept: the Nokia brand, its patents, its mapping business, and the network equipment business it had just taken full control of, by buying out its partner Siemens for 1.7 billion euros. Elop stepped aside as chief executive, to run the phone business Nokia had just agreed to sell.",
+   "visual": "`split` (stays with Nokia): brand, patents, HERE maps, networks (NSN, €1.7bn for Siemens' half, Aug 2013)",
+   "say": "What Nokia kept: the Nokia brand, its patents, its mapping business, and the network equipment business it had just taken full control of, by buying out its partner Siemens for one point seven billion euros. Ee-lop stepped aside as chief executive, to run the phone business Nokia had just agreed to sell."
+  },
+  {
+   "id": "b27",
+   "chapter": "5 · The sale",
+   "scene": "quote",
+   "p": {
+    "head": "2 September 2013 · Microsoft's chief executive",
+    "quote": {
+     "lines": [
+      "It's a bold step into the future –",
+      "a win-win for employees, shareholders",
+      "and consumers of both companies."
+     ],
+     "who": "Steve Ballmer, chief executive, Microsoft",
+     "where": "Microsoft and Nokia joint press release, 2 September 2013",
+     "px": 46
+    },
+    "foot": [
+     "closed 25 April 2014 · Nokia's gain on the sale: €3.17bn",
+     "Nokia 20-F for 2014"
+    ],
+    "footAt": 0.616
+   },
+   "yr": 2014,
+   "text": "Microsoft's chief executive, Steve Ballmer, called it a bold step into the future, a win-win for employees, shareholders and consumers of both companies. The sale closed on the 25th of April 2014. Nokia booked a gain of about 3.2 billion euros on it.",
+   "visual": "Steve Ballmer, joint press release, 2 Sep 2013; foot: closed 25 Apr 2014; Nokia's gain €3.18bn (20-F 2014)",
+   "say": "Microsoft's chief executive, Steve Bawlmer, called it a bold step into the future, a win-win for employees, shareholders and consumers of both companies. The sale closed on the 25th of April 2014. Nokia booked a gain of about three point two billion euros on it."
+  },
+  {
+   "id": "b28",
+   "chapter": "6 · What Microsoft did with it",
+   "scene": "msbooks",
+   "p": {
+    "ats": [
+     0.02,
+     0.323,
+     0.588
+    ]
+   },
+   "yr": 2014,
+   "text": "In its own accounts, Microsoft put the total purchase price at 9.5 billion dollars. That counts 1.5 billion dollars of cash that came with the business, and 2.1 billion of convertible notes, money Microsoft had lent Nokia in 2013, settled as part of the price.",
+   "visual": "$9.47bn stacked: cash acquired $1.5bn, convertible notes $2.1bn, cash paid (rest) (Microsoft 10-K 2014)",
+   "say": "In its own accounts, Microsoft put the total purchase price at nine point five billion dollars. That counts one point five billion dollars of cash that came with the business, and two point one billion of convertible notes, money Microsoft had lent Nokia in 2013, settled as part of the price."
+  },
+  {
+   "id": "b29",
+   "chapter": "6 · What Microsoft did with it",
+   "scene": "quote",
+   "p": {
+    "head": "8 July 2015 · Microsoft, on its phone business",
+    "quote": {
+     "lines": [
+      "the future prospects for the",
+      "Phone Hardware segment are below",
+      "original expectations"
+     ],
+     "who": "Microsoft Corporation",
+     "where": "Form 8-K, 8 July 2015",
+     "px": 50
+    },
+    "foot": [
+     "$7.5bn written down: goodwill and other assets (10-K, fiscal 2015)",
+     "and up to 7,800 jobs cut, mostly in phones"
+    ],
+    "footAt": 0.548
+   },
+   "yr": 2015,
+   "text": "In July 2015, about fifteen months after the deal closed, Microsoft said the future prospects of its phone hardware business were below original expectations. It wrote down 7.5 billion dollars of goodwill and other assets from the purchase, and cut up to 7,800 jobs, most of them in phones.",
+   "visual": "Microsoft 8-K, 8 Jul 2015 ('below original expectations'); foot: $7.5bn impairment (10-K 2015), up to 7,800 jobs",
+   "say": "In July 2015, about fifteen months after the deal closed, Microsoft said the future prospects of its phone hardware business were below original expectations. It wrote down seven point five billion dollars of goodwill and other assets from the purchase, and cut up to seven thousand, eight hundred jobs, most of them in phones."
+  },
+  {
+   "id": "b30",
+   "chapter": "6 · What Microsoft did with it",
+   "scene": "figures",
+   "p": {
+    "head": "May 2016",
+    "items": [
+     {
+      "big": "$350m",
+      "small": "basic phones sold to FIH Mobile (Foxconn) and HMD Global",
+      "hot": true
+     },
+     {
+      "big": "~$950m",
+      "small": "another impairment and restructuring charge"
+     },
+     {
+      "big": "1,850",
+      "small": "more jobs cut (up to), 1,350 of them in Finland"
+     }
+    ],
+    "ats": [
+     0.104,
+     0.646,
+     0.893
+    ],
+    "src": "Microsoft press release, 18 May 2016; Microsoft 8-K, 25 May 2016"
+   },
+   "yr": 2016,
+   "text": "In May 2016 it went further. It sold the basic phone business, with its brands and a factory in Vietnam, to FIH Mobile, part of Foxconn, and to HMD Global, for 350 million dollars. The same month, it took another charge of about 950 million dollars, and cut up to 1,850 more jobs.",
+   "visual": "$350m feature phones to FIH Mobile + HMD Global; ~$950m charge; up to 1,850 jobs (Microsoft, May 2016)",
+   "say": "In May 2016 it went further. It sold the basic phone business, with its brands and a factory in Vietnam, to F I H Mobile, part of Fox-con, and to H M D Global, for 350 million dollars. The same month, it took another charge of about 950 million dollars, and cut up to one thousand, eight hundred and fifty more jobs."
+  },
+  {
+   "id": "b31",
+   "chapter": "6 · What Microsoft did with it",
+   "scene": "bars",
+   "p": {
+    "head": "The phone business, in Microsoft's dollars",
+    "max": 10.5,
+    "bars": [
+     {
+      "v": 9.465,
+      "txt": "$9.5bn",
+      "label": "recorded",
+      "sub": "April 2014"
+     },
+     {
+      "v": 7.5,
+      "txt": "$7.5bn",
+      "label": "written down",
+      "sub": "quarter to June 2015",
+      "hot": true
+     },
+     {
+      "v": 0.35,
+      "txt": "$350m",
+      "label": "basic phones sold on",
+      "sub": "May 2016"
+     }
+    ],
+    "ats": [
+     0.208,
+     0.455,
+     0.708
+    ],
+    "foot": "Microsoft 10-K for fiscal 2014 and 2015; Microsoft press release, 18 May 2016. Not converted to euros."
+   },
+   "yr": 2016,
+   "text": "So, in Microsoft's own dollars: 9.5 billion recorded at the purchase, 7.5 billion written down a year later, and the basic phones sold on for 350 million.",
+   "visual": "three bars in USD: recorded $9.47bn / written down $7.5bn / sold on $0.35bn",
+   "say": "So, in Microsoft's own dollars: nine point five billion recorded at the purchase, seven point five billion written down a year later, and the basic phones sold on for 350 million."
+  },
+  {
+   "id": "b32",
+   "chapter": "7 · What Nokia is today",
+   "scene": "today",
+   "p": {
+    "at": 0.464,
+    "alAt": 0.166
+   },
+   "yr": 2025,
+   "text": "And Nokia? It did not die. It became the network company. After buying out Siemens, it bought the network maker Alcatel Lucent, a deal completed in January 2016. In 2025, Nokia's net sales were 19.9 billion euros, almost all from equipment and software for telecom networks and data centres, plus 1.5 billion from licensing its patents and its name.",
+   "visual": "stacked bar 2025 net sales: Network Infrastructure 8.0, Mobile Networks 7.8, Cloud and Network Services 2.6, Nokia Technologies 1.5 (20-F 2025)",
+   "say": "And Nokia? It did not die. It became the network company. After buying out Siemens, it bought the network maker Alcatel Loo-sent, a deal completed in January 2016. In 2025, Nokia's net sales were nineteen point nine billion euros, almost all from equipment and software for telecom networks and data centers, plus one point five billion from licensing its patents and its name."
+  },
+  {
+   "id": "b33",
+   "chapter": "7 · What Nokia is today",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "2016",
+      "t": "HMD: Nokia phones, 10 years",
+      "s": "exclusive licence, phones and tablets"
+     },
+     {
+      "d": "AUGUST 2023",
+      "t": "Licence to end by Mar 2026",
+      "s": "amended"
+     },
+     {
+      "d": "OCTOBER 2025",
+      "t": "Basic phones only, to 2029",
+      "s": "limited countries, to March 2029"
+     }
+    ],
+    "hl": [
+     2
+    ],
+    "ats": [
+     0.02,
+     0.449,
+     0.62
+    ],
+    "src": "Nokia 20-F for 2025 (related parties: HMD Global Oy)"
+   },
+   "yr": 2026,
+   "text": "The name on phones went a different way. In 2016, Nokia gave HMD Global an exclusive ten-year licence to make Nokia-branded phones and tablets. In 2023, the two agreed it would expire by March 2026. In October 2025, they extended it for Nokia-branded basic phones only, in a limited number of countries, until March 2029.",
+   "visual": "2016 HMD licence (10 yrs) / Aug 2023 amended: ends by Mar 2026 / Oct 2025 basic phones, limited countries, to Mar 2029 (20-F 2025)",
+   "say": "The name on phones went a different way. In 2016, Nokia gave H M D Global an exclusive ten year license to make Nokia branded phones and tablets. In 2023, the two agreed it would expire by March 2026. In October 2025, they extended it for Nokia branded basic phones only, in a limited number of countries, until March 2029."
+  },
+  {
+   "id": "b34",
+   "chapter": "7 · What Nokia is today",
+   "scene": "nchart",
+   "p": {
+    "to": 2013,
+    "from": 1997,
+    "gat": 0.02,
+    "gspan": 0.35,
+    "labels": [
+     [
+      2008,
+      "units"
+     ],
+     [
+      2000,
+      "mvh"
+     ],
+     [
+      2007,
+      "mvh"
+     ],
+     [
+      2012,
+      "mvl"
+     ],
+     [
+      2008,
+      "share"
+     ]
+    ]
+   },
+   "yr": 2013,
+   "text": "Here is the whole record from the filings. Phones sold rose every year for ten years, to 468 million in 2008, and after one small rebound, fell. The market value peaked in 2000, came back to just over a third of that peak in 2007, and by 2012, at its low, had fallen below 5 billion euros.",
+   "visual": "1998-2013 market value ranges and 1998-2012 phones sold"
+  },
+  {
+   "id": "b35",
+   "chapter": "7 · What Nokia is today",
+   "scene": "bars",
+   "p": {
+    "head": "Side by side, in euros",
+    "max": 320,
+    "bars": [
+     {
+      "v": 301.87,
+      "txt": "~€302bn",
+      "label": "Peak market value",
+      "sub": "2000, our estimate"
+     },
+     {
+      "v": 4.93,
+      "txt": "~€4.9bn",
+      "label": "Lowest market value",
+      "sub": "Q3 2012, our estimate"
+     },
+     {
+      "v": 5.44,
+      "txt": "€5.44bn",
+      "label": "Agreed by Microsoft",
+      "sub": "2013: phones + patent licence",
+      "hot": true
+     }
+    ],
+    "ats": [
+     0.1,
+     0.383,
+     0.56
+    ],
+    "foot": "Market value: quoted share price x shares (Nokia 20-F), all of Nokia. Price: joint press release, 2 Sep 2013."
+   },
+   "yr": 2013,
+   "text": "Put it side by side. The stock market's peak, in 2000: about 300 billion euros. Its low, in 2012: about 4.9 billion. And the price Microsoft agreed for the phones and the patent licence, in 2013: 5.44 billion.",
+   "visual": "three bars: peak ~€302bn / 2012 low ~€4.9bn / Microsoft agreed €5.44bn",
+   "say": "Put it side by side. The stock market's peak, in 2000: about 300 billion euros. Its low, in 2012: about four point nine billion. And the price Microsoft agreed for the phones and the patent license, in 2013: five point four four billion."
+  },
+  {
+   "id": "b36",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "px": 34,
+    "items": [
+     "Market values: our estimates, quoted price range x shares at the start of each year",
+     "They cover all of Nokia, networks included: not like-for-like with the phone sale",
+     "Market shares: Nokia's own estimates; it changed its definition in 2010",
+     "2012 share: an analyst's estimate (Strategy Analytics), quoted by Nokia",
+     "The memo: published by the press, not a filing",
+     "Microsoft's dollars are not converted into euros"
+    ]
+   },
+   "yr": 2026,
+   "text": "Some limits. Market values are our own estimates: the highest and lowest quoted share price in each annual report, times the shares outstanding at the start of that year. They are for all of Nokia, networks included, so they are not like-for-like with the price of the phone business. Market shares are Nokia's own estimates, and Nokia changed how it measured the market in 2010. The 2012 figure is an analyst's. The memo comes from the press, not a filing. And we do not convert Microsoft's dollars into euros.",
+   "visual": "numbered limits"
+  },
+  {
+   "id": "b37",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "px": 40,
+    "items": [
+     "The world's biggest phone maker, and first in smartphones",
+     "From half of all smartphones (2007) to a sale (2013)",
+     "It survived on the part most people never saw: the networks"
+    ]
+   },
+   "yr": 2026,
+   "text": "Three things. First, Nokia was the world's biggest phone maker for more than a decade, and it sold smartphones before the iPhone. Second, it lost them in six years, from half of all smartphones in 2007, by its own estimate, to a sale in 2013. Third, the company survived by keeping the part most people never saw: the networks.",
+   "visual": "three numbered points"
+  },
+  {
+   "id": "b38",
+   "chapter": "Three things",
+   "scene": "endcard",
+   "p": {},
+   "yr": 2026,
+   "text": "This is Where They Fell: tech companies, told through the decisions they made and the numbers that followed. Every number in this video comes from a filing or a named source, listed in the description. If you want the next company's story, subscribe to Where They Fell.",
+   "visual": "channel name, space for end-screen elements; one ask: subscribe"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+[
+ {"id": "short1_burning_platform", "title": "Nokia's CEO told staff: we are standing on a burning platform",
+  "head": ["\"We too, are standing", "on a burning platform.\""], "beats": ["b19", "b20"], "sx": 120, "sw": 1680,
+  "tag": "Full story: how a €300 billion phone giant sold its phones for €5.4 billion",
+  "thumb": {"big": ["BURNING", "PLATFORM"], "small": "Nokia's chief executive to his staff, 8 February 2011", "beat": "b19", "at": 0.95},
+  "description": "On 8 February 2011 Nokia's new chief executive, Stephen Elop, told staff in a memo (published by Engadget and The Wall Street Journal) that Nokia was 'standing on a burning platform', and that 'the first iPhone shipped in 2007, and we still don't have a product that is close to their experience.' Three days later Nokia announced it would adopt Microsoft's Windows Phone as its primary smartphone platform, while still expecting to sell about 150 million more Symbian phones (Nokia 20-F filings). From the full video on Where They Fell. #nokia #techhistory #business\n\nSubscribe: https://www.youtube.com/@WhereTheyFell?sub_confirmation=1"},
+ {"id": "short2_worth_less", "title": "All of Nokia was worth less than Microsoft paid for its phones",
+  "head": ["All of Nokia: ~€4.9bn.", "Its phones: €5.44bn."], "beats": ["b23", "b24"], "sx": 120, "sw": 1680,
+  "tag": "Full story: how a €300 billion phone giant sold its phones for €5.4 billion",
+  "thumb": {"big": ["€4.9 BILLION", "FOR ALL OF NOKIA"], "small": "Nokia at its lowest share price, 2012 (our estimate from its 20-F)", "beat": "b24", "at": 0.97},
+  "description": "In the third quarter of 2012, at Nokia's lowest share price, the stock market valued the whole company, networks included, at about €4.9 billion (our estimate: quoted price x shares outstanding, from Nokia's 20-F). In September 2013 Microsoft agreed to pay €3.79 billion for Nokia's Devices & Services business and €1.65 billion for a ten-year licence to its patents: €5.44 billion in cash (joint press release). From the full video on Where They Fell. #nokia #microsoft #business\n\nSubscribe: https://www.youtube.com/@WhereTheyFell?sub_confirmation=1"},
+ {"id": "short3_written_down", "title": "Microsoft wrote down $7.5 billion on Nokia's phones",
+  "head": ["Microsoft bought Nokia's phones.", "It wrote down $7.5bn."], "beats": ["b29", "b30", "b31"], "sx": 120, "sw": 1680,
+  "tag": "Full story: how a €300 billion phone giant sold its phones for €5.4 billion",
+  "thumb": {"big": ["$7.5 BILLION", "WRITTEN DOWN"], "small": "Microsoft and Nokia's phone business, 2015-2016", "beat": "b31", "at": 0.97},
+  "description": "In July 2015, about fifteen months after buying Nokia's phone business, Microsoft said its phone hardware prospects were 'below original expectations', wrote down $7.5 billion of goodwill and other assets and cut up to 7,800 jobs (Microsoft 8-K and 10-K). In May 2016 it sold the basic phone business to FIH Mobile and HMD Global for $350 million (Microsoft press release). From the full video on Where They Fell. #nokia #microsoft #techhistory\n\nSubscribe: https://www.youtube.com/@WhereTheyFell?sub_confirmation=1"}
+]

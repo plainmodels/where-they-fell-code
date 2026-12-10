@@ -1,0 +1,200 @@
+{
+ "years": [
+  {
+   "y": 1998,
+   "mvh": 60.89,
+   "mvl": 17.57,
+   "units": 40.8,
+   "share": 25.0,
+   "sales": 13.326,
+   "op": 2.489
+  },
+  {
+   "y": 1999,
+   "mvh": 206.44,
+   "mvl": 63.03,
+   "units": 78.5,
+   "share": 28.5,
+   "sales": 19.772,
+   "op": 3.908
+  },
+  {
+   "y": 2000,
+   "mvh": 301.87,
+   "mvl": 166.61,
+   "units": 128.0,
+   "share": 32.0,
+   "sales": 30.376,
+   "op": 5.776
+  },
+  {
+   "y": 2001,
+   "mvh": 218.18,
+   "mvl": 67.33,
+   "units": 140.0,
+   "share": 37.0,
+   "sales": 31.191,
+   "op": 3.362
+  },
+  {
+   "y": 2002,
+   "mvh": 139.48,
+   "mvl": 52.57,
+   "units": 152.0,
+   "share": 38.0,
+   "sales": 30.016,
+   "op": 4.78
+  },
+  {
+   "y": 2003,
+   "mvh": 77.35,
+   "mvl": 54.76,
+   "units": 179.3,
+   "share": 38.0,
+   "sales": 29.455,
+   "op": 5.011
+  },
+  {
+   "y": 2004,
+   "mvh": 88.32,
+   "mvl": 42.16,
+   "units": 207.7,
+   "share": 32.0,
+   "sales": 29.371,
+   "op": 4.326
+  },
+  {
+   "y": 2005,
+   "mvh": 70.67,
+   "mvl": 48.23,
+   "units": 265.0,
+   "share": 33.0,
+   "smart": 28.5,
+   "sales": 34.191,
+   "op": 4.639
+  },
+  {
+   "y": 2006,
+   "mvh": 77.81,
+   "mvl": 60.96,
+   "units": 347.0,
+   "share": 36.0,
+   "smart": 39.0,
+   "sales": 41.121,
+   "op": 5.488
+  },
+  {
+   "y": 2007,
+   "mvh": 113.42,
+   "mvl": 58.02,
+   "units": 437.0,
+   "share": 38.0,
+   "smart": 60.5,
+   "sales": 51.058,
+   "op": 7.985
+  },
+  {
+   "y": 2008,
+   "mvh": 99.15,
+   "mvl": 38.27,
+   "units": 468.0,
+   "share": 39.0,
+   "smart": 60.6,
+   "sales": 50.71,
+   "op": 4.966
+  },
+  {
+   "y": 2009,
+   "mvh": 45.3,
+   "mvl": 24.66,
+   "units": 432.0,
+   "share": 38.0,
+   "smart": 67.8,
+   "sales": 40.984,
+   "op": 1.197
+  },
+  {
+   "y": 2010,
+   "mvh": 43.83,
+   "mvl": 24.44,
+   "units": 453.0,
+   "share": 32.0,
+   "smart": 103.6,
+   "sales": 42.446,
+   "op": 2.07
+  },
+  {
+   "y": 2011,
+   "mvh": 31.49,
+   "mvl": 12.35,
+   "units": 417.1,
+   "share": 26.0,
+   "smart": 77.3,
+   "sales": 38.659,
+   "op": -1.073
+  },
+  {
+   "y": 2012,
+   "mvh": 16.55,
+   "mvl": 4.93,
+   "units": 335.1,
+   "share": 21.0,
+   "smart": 35.1,
+   "sales": 30.176,
+   "op": -2.303
+  },
+  {
+   "y": 2013,
+   "mvh": 22.38,
+   "mvl": 8.54
+  }
+ ],
+ "deal": {
+  "D&S business": 3.79,
+  "patent licence": 1.65,
+  "total": 5.44,
+  "people transferred": 32000.0,
+  "sales of operations sold 2012": 14.9,
+  "Lumia units Q2 2013": 7.4,
+  "Mobile Phones units Q2 2013": 53.7,
+  "Nokia gain on sale": 3.175,
+  "Microsoft purchase price": 9.465,
+  "Microsoft cash acquired": 1.503,
+  "Microsoft impairment 2015": 7.5,
+  "Microsoft impairment 2015 announced": 7.6,
+  "Microsoft jobs 2015": 7800.0,
+  "Microsoft charge 2016": 0.95,
+  "Microsoft jobs 2016": 1850.0,
+  "feature phones sold 2016": 0.35,
+  "Siemens stake in NSN": 1.7
+ },
+ "today": {
+  "net sales 2025": 19.889,
+  "operating profit 2025": 0.885,
+  "Network Infrastructure 2025": 8.0,
+  "Mobile Networks 2025": 7.8,
+  "Cloud and Network Services 2025": 2.6,
+  "Nokia Technologies 2025": 1.5
+ },
+ "smart_share": {
+  "2007": 52.0,
+  "2008": 38.0,
+  "2009": 38.0
+ },
+ "lumia_2012": 13.4,
+ "net_profit_2012_bn": -3.106,
+ "derived": {
+  "peak_bn": 301.87,
+  "peak_end2000_shares_bn": 304.43,
+  "low2001_bn": 67.33,
+  "high2007_bn": 113.42,
+  "low2008_bn": 38.27,
+  "low2012_bn": 4.93,
+  "peak_to_sales_2000": 9.9,
+  "share1998": 25.0,
+  "share_peak": 39.0,
+  "share_peak_year": 2008,
+  "units_peak": 468.0,
+  "units_peak_year": 2008
+ }
+}
