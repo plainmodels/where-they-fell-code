@@ -1,0 +1,643 @@
+{
+ "episode": "wf05",
+ "title": "Byju's: How a $22 Billion Startup Was Written Down to Zero",
+ "case": "CASE 05 · BYJU'S",
+ "voice": "am_puck",
+ "lang": "en-us",
+ "speed": 1.1,
+ "gap": 0.5,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "split",
+   "p": {
+    "hi": "$22bn",
+    "lo": "$0",
+    "loAt": 0.518,
+    "pal": "rise"
+   },
+   "yr": 2022,
+   "text": "You have seen this kind of startup before: 22 billion dollars in 2022, written down to zero by 2024. But how did Byju's actually lose it?",
+   "visual": "illustrated split: a bright classroom with a tablet and a rising rocket, '$22bn, 2022'; a dark empty classroom, '$0, 2024: written down'",
+   "sfx": [
+    [
+     0.05,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "teaser",
+   "p": {
+    "inAt": 0.17,
+    "outAt": 0.276,
+    "loanAt": 0.559,
+    "lateAt": 0.644,
+    "courtAt": 0.855,
+    "per100": 258,
+    "pal": "rise"
+   },
+   "yr": 2022,
+   "text": "The short answer is in its own accounts. In the year to March 2022, for every 100 rupees that came in, Byju's spent 258. A company that spends more than it earns has to find the difference: Byju's raised it from investors, and borrowed 1.2 billion dollars. Then its accounts began arriving late, its lenders declared a default, and the fall moved into the courts. The sources are in the description.",
+   "visual": "'₹100 in → ₹258 out' (FY2022), then a loan bag '$1.2bn', then a calendar page stamped LATE",
+   "say": "The short answer is in its own accounts. In the year to March 2022, for every 100 rupees that came in, Byju's spent 258. A company that spends more than it earns has to find the difference: Byju's raised it from investors, and borrowed one point two billion dollars. Then its accounts began arriving late, its lenders declared a default, and the fall moved into the courts. The sources are in the description."
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "kicker": "CASE 05",
+    "title": [
+     "Byju's: how a $22 billion",
+     "startup was written",
+     "down to zero"
+    ],
+    "sub": "and what is left of it today",
+    "pal": "rise"
+   },
+   "yr": 2024,
+   "text": "So how does India's most valuable startup end up in insolvency, over a cricket sponsorship bill? And what is left of it now?",
+   "visual": "title card",
+   "gap": 0.8
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "Six steps",
+    "px": 44,
+    "items": [
+     "The rise",
+     "The money",
+     "The paperwork",
+     "The markdowns",
+     "The courts",
+     "What is left"
+    ],
+    "note": "Several cases are still being fought: we only say what courts, filings and the companies have said.",
+    "pal": "rise"
+   },
+   "yr": 2026,
+   "text": "We will take it in six steps. The rise. The money. The paperwork. The markdowns. The courts. And what is left. A note before we start: several of these cases are still being fought. We only say what courts, filings and the companies themselves have said.",
+   "visual": "six chapters + the legal note"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · The rise",
+   "scene": "classroom",
+   "p": {
+    "stadAt": 0.261,
+    "tabAt": 0.589,
+    "appAt": 0.822,
+    "n": 25000.0,
+    "pal": "rise"
+   },
+   "yr": 2011,
+   "text": "It began with exam coaching. Byju Raveendran's classes grew so large that, by one account, he was teaching about 25,000 students at once, in an indoor stadium in Delhi. The company behind the brand, Think and Learn, was formed in 2011. In August 2015 it launched the Byju's learning app.",
+   "visual": "a stadium of seats becomes a tablet with a lesson on it; 2011 / Aug 2015",
+   "say": "It began with exam coaching. Byju Raveendran's classes grew so large that, by one account, he was teaching about twenty-five thousand students at once, in an indoor stadium in Delhi. The company behind the brand, Think and Learn, was formed in 2011. In August 2015 it launched the Byju's learning app."
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · The rise",
+   "scene": "users",
+   "p": {
+    "a1": 0.142,
+    "a2": 0.739,
+    "u1": 80.0,
+    "p1": 5.5,
+    "u2": 150.0,
+    "pal": "rise"
+   },
+   "yr": 2021,
+   "text": "The app grew fast. By early 2021, Byju's said it had 80 million users, 5.5 million of them paying. By March 2022, it said 150 million.",
+   "visual": "the tablet multiplies; counters 80m (5.5m paying, early 2021) -> 150m (Mar 2022), company figures",
+   "say": "The app grew fast. By early 2021, Byju's said it had 80 million users, five point five million of them paying. By March 2022, it said 150 million."
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · The rise",
+   "scene": "rocket",
+   "p": {
+    "mode": "rise",
+    "upto": 4,
+    "ats": [
+     0.242,
+     0.593,
+     0.742,
+     0.871
+    ],
+    "pal": "rise"
+   },
+   "yr": 2021,
+   "text": "And investors kept paying more for each share. A funding round in July 2019 valued Byju's at 5.75 billion dollars. Late 2020, about 11 billion. June 2021, 16.5 billion. October 2021, 18 billion.",
+   "visual": "a rocket climbs a valuation scale; stages light at $5.75bn / ~$11bn / $16.5bn / $18bn",
+   "say": "And investors kept paying more for each share. A funding round in July 2019 valued Byju's at five point seven five billion dollars. Late 2020, about 11 billion. June 2021, sixteen point five billion. October 2021, 18 billion."
+  },
+  {
+   "id": "b08",
+   "chapter": "1 · The rise",
+   "scene": "rocket",
+   "p": {
+    "mode": "rise",
+    "upto": 5,
+    "from": 4,
+    "ats": [
+     0,
+     0,
+     0,
+     0,
+     0.05
+    ],
+    "peak": true,
+    "noteAt": 0.622,
+    "pal": "rise"
+   },
+   "yr": 2022,
+   "text": "In March 2022, an 800 million dollar round, half of it from the founder himself, valued it at about 22 billion. That made it India's most valuable startup, as reported at the time.",
+   "visual": "final stage $22bn (Mar 2022), sparks; note 'funding-round prices, not market prices'",
+   "sfx": [
+    [
+     0.1,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b09",
+   "chapter": "1 · The rise",
+   "scene": "stadium",
+   "p": {
+    "shirtAt": 0.304,
+    "ballAt": 0.613,
+    "pal": "rise"
+   },
+   "yr": 2019,
+   "text": "Byju's spent like a company that expected to keep growing. In 2019 it signed to sponsor India's national cricket team. In March 2022, FIFA named it an official sponsor of the World Cup in Qatar.",
+   "visual": "a generic team shirt (no marks) with 'SPONSOR' and 25 Jul 2019; a generic football with 24 Mar 2022",
+   "say": "Byju's spent like a company that expected to keep growing. In 2019 it signed to sponsor India's national cricket team. In March 2022, Fee-fa named it an official sponsor of the World Cup in Qatar."
+  },
+  {
+   "id": "b10",
+   "chapter": "1 · The rise",
+   "scene": "shopping",
+   "p": {
+    "ats": [
+     0.082,
+     0.294,
+     0.446
+    ],
+    "quoteAt": 0.627,
+    "pal": "rise"
+   },
+   "yr": 2021,
+   "text": "It also bought companies. Aakash, a chain of coaching centres, for nearly 1 billion dollars. Epic, an American reading app, for 500 million. Tynker, a coding platform for children, for 200 million. The founder later called the year to March 2022, quote, a uniquely belligerent year, which included nine acquisitions.",
+   "visual": "boxes stack up: Aakash ~$1bn, Epic $500m, Tynker $200m; quote card",
+   "say": "It also bought companies. Aakash, a chain of coaching centres, for nearly 1 billion dollars. Epic, an American reading app, for 500 million. Tinker, a coding platform for children, for 200 million. The founder later called the year to March 2022, quote, a uniquely belligerent year, which included nine acquisitions."
+  },
+  {
+   "id": "b11",
+   "chapter": "1 · The rise",
+   "scene": "loan",
+   "p": {
+    "bagAt": 0.05,
+    "lendAt": 0.51,
+    "agentAt": 0.624,
+    "pal": "rise"
+   },
+   "yr": 2021,
+   "text": "And in November 2021, it borrowed. A US subsidiary, Byju's Alpha, took a 1.2 billion dollar term loan, sold on to 37 lenders. Their agent, GLAS Trust, would become the most important name in this story.",
+   "visual": "a money bag '$1.2bn', 24 Nov 2021, 'Byju's Alpha, Inc. (Delaware)', 37 lenders; agent GLAS Trust",
+   "say": "And in November 2021, it borrowed. A U S subsidiary, Byju's Alpha, took a one point two billion dollar term loan, sold on to 37 lenders. Their agent, Glass Trust, would become the most important name in this story."
+  },
+  {
+   "id": "b12",
+   "chapter": "2 · The money",
+   "scene": "spend",
+   "p": {
+    "ats": [
+     0.104,
+     0.36,
+     0.425
+    ],
+    "usdAt": 0.76,
+    "pal": "rise"
+   },
+   "yr": 2022,
+   "text": "Here is what the accounts show. In the year to March 2020, Byju's spent 114 rupees for every 100 that came in. The next year, 289. In the year to March 2022, 258: about 53 billion rupees in, 137 billion out, and a loss of 82 billion. In dollars, that is about 710 million in, and a loss of about 1.1 billion.",
+   "visual": "income vs expenses bars FY2020-FY2022 (₹ billion); spend per ₹100: 114 / 289 / 258",
+   "say": "Here is what the accounts show. In the year to March 2020, Byju's spent 114 rupees for every 100 that came in. The next year, 289. In the year to March 2022, 258: about 53 billion rupees in, 137 billion out, and a loss of 82 billion. In dollars, that is about 710 million in, and a loss of about one point one billion."
+  },
+  {
+   "id": "b13",
+   "chapter": "2 · The money",
+   "scene": "spend",
+   "p": {
+    "ats": [
+     -1,
+     -1,
+     -1
+    ],
+    "promo": true,
+    "promoAt": 0.336,
+    "pal": "rise"
+   },
+   "yr": 2022,
+   "text": "Much of it went on selling. In that same year, advertising and production alone cost 41 billion rupees: 78 rupees of every 100 that came in.",
+   "visual": "`spend` (cont.): FY2022 advertising and production ₹41.4bn = 78% of income"
+  },
+  {
+   "id": "b14",
+   "chapter": "2 · The money",
+   "scene": "multiple",
+   "p": {
+    "at": 0.05,
+    "towerAt": 0.174,
+    "noteAt": 0.56,
+    "pal": "rise"
+   },
+   "yr": 2022,
+   "text": "Now set that against the valuation. 22 billion dollars was about 31 times everything that came in during that year. A price like that assumes the growth will keep coming, and so will the money to pay for it.",
+   "visual": "one coin of FY2022 income ($0.71bn) against a tower of 31 coins ($22bn)"
+  },
+  {
+   "id": "b15",
+   "chapter": "3 · The paperwork",
+   "scene": "dusk",
+   "p": {
+    "lawAt": 0.153,
+    "fyAt": 0.651,
+    "pal": "fall"
+   },
+   "yr": 2022,
+   "text": "Then the paperwork started to slip. Under Indian company law, a company's audited accounts go to its annual meeting within six months of the year's end. Byju's results for the year to March 2021 came out about 17 months after it ended.",
+   "visual": "the sky turns from day to night; a calendar: deadline 6 months; FY2021 17.5 months"
+  },
+  {
+   "id": "b16",
+   "chapter": "3 · The paperwork",
+   "scene": "quote",
+   "p": {
+    "head": "Byju's, on its results for the year to March 2021",
+    "quote": {
+     "lines": [
+      "…almost 40 per cent of the revenue",
+      "was deferred to subsequent years."
+     ],
+     "who": "Think & Learn (Byju's), company statement",
+     "where": "as reported by Business Today, 14 Sep 2022 · new revenue recognition 'as advised by its auditors'",
+     "px": 46
+    },
+    "pal": "fall"
+   },
+   "yr": 2022,
+   "text": "When they did, the company said almost 40 percent of that year's revenue had been deferred to later years, after a change in how it counted revenue, as advised by its auditors.",
+   "visual": "Byju's, on its FY2021 results (Sep 2022)"
+  },
+  {
+   "id": "b17",
+   "chapter": "3 · The paperwork",
+   "scene": "defaults",
+   "p": {
+    "docAt": 0.03,
+    "ats": [
+     0.586,
+     0.739,
+     0.825
+    ],
+    "pal": "fall"
+   },
+   "yr": 2022,
+   "text": "The accounts for the next year were later still. And the 1.2 billion dollar loan required them. According to the Delaware Supreme Court, the loan's own amendments listed the defaults: no audited accounts for the year to March 2022, missing quarterly figures, and a subsidiary that had not signed on as a guarantor.",
+   "visual": "a loan document with three 'Specified Defaults' ticking red; Delaware Supreme Court, 23 Sep 2024",
+   "say": "The accounts for the next year were later still. And the one point two billion dollar loan required them. According to the Delaware Supreme Court, the loan's own amendments listed the defaults: no audited accounts for the year to March 2022, missing quarterly figures, and a subsidiary that had not signed on as a guarantor."
+  },
+  {
+   "id": "b18",
+   "chapter": "3 · The paperwork",
+   "scene": "timeline",
+   "p": {
+    "events": [
+     {
+      "d": "24 NOVEMBER 2022",
+      "t": "Time to fix them runs out",
+      "s": "cure period ends, defaults uncured"
+     },
+     {
+      "d": "6 JANUARY 2023",
+      "t": "Lenders wait longer",
+      "s": "7th amendment: no notice before 10 Feb"
+     },
+     {
+      "d": "3 MARCH 2023",
+      "t": "Notice of default",
+      "s": "lenders' agent takes control of Byju's Alpha"
+     }
+    ],
+    "hl": [
+     2
+    ],
+    "ats": [
+     0.02,
+     0.315,
+     0.464
+    ],
+    "src": "Delaware Supreme Court, Ravindran v. GLAS Trust, No. 463, 2023, decided 23 Sep 2024 (background facts)",
+    "pal": "fall"
+   },
+   "yr": 2023,
+   "text": "The lenders gave Byju's until November 2022 to fix them, then waited a little more. On the 3rd of March 2023, their agent sent a notice of default, and took control of Byju's Alpha.",
+   "visual": "24 Nov 2022 cure period ends / 6 Jan 2023 seventh amendment / 3 Mar 2023 default notice, lenders take control of Byju's Alpha"
+  },
+  {
+   "id": "b19",
+   "chapter": "3 · The paperwork",
+   "scene": "board",
+   "p": {
+    "audAt": 0.064,
+    "invAt": 0.664,
+    "pal": "fall"
+   },
+   "yr": 2023,
+   "text": "In June 2023, its auditor, Deloitte, resigned, saying the accounts for the year to March 2022 were long delayed and it could not start its audit. That same month, the board members of three of its investors stepped down.",
+   "visual": "a boardroom table; the auditor's chair and three investor chairs go empty; 22 Jun 2023"
+  },
+  {
+   "id": "b20",
+   "chapter": "3 · The paperwork",
+   "scene": "late",
+   "p": {
+    "ats": [
+     0.02,
+     0.06,
+     0.0,
+     0.322
+    ],
+    "formAt": 0.486,
+    "pal": "fall"
+   },
+   "yr": 2026,
+   "text": "Those accounts were finally filed in January 2024, about 22 months after the year ended. And the accounts for the year to March 2023? In October 2026, the resolution professional now running the company wrote that the last audited financial statements available were for 2022.",
+   "visual": "months after year end: 6 (legal deadline) / 17.5 / 21.8 / FY2023 still none at 42.5 months (Form G, Oct 2026)"
+  },
+  {
+   "id": "b21",
+   "chapter": "4 · The markdowns",
+   "scene": "rocket",
+   "p": {
+    "mode": "fall",
+    "marks": [
+     0,
+     1,
+     2
+    ],
+    "ats": [
+     0.714,
+     0.766,
+     0.881
+    ],
+    "pal": "fall"
+   },
+   "yr": 2023,
+   "text": "Investors who held the shares began to mark them down. BlackRock, a small shareholder, reports its holdings in public fund filings. By its numbers, Byju's was worth about 11.5 billion dollars in late 2022, 8.4 billion in March 2023, and about 1 billion by October 2023.",
+   "visual": "`rocket` (fall): the rocket stalls and drops past $11.5bn / $8.4bn / ~$1bn (BlackRock fund filings, as reported)",
+   "say": "Investors who held the shares began to mark them down. BlackRock, a small shareholder, reports its holdings in public fund filings. By its numbers, Byju's was worth about eleven point five billion dollars in late 2022, eight point four billion in March 2023, and about 1 billion by October 2023."
+  },
+  {
+   "id": "b22",
+   "chapter": "4 · The markdowns",
+   "scene": "rocket",
+   "p": {
+    "mode": "fall",
+    "marks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ats": [
+     -1,
+     -1,
+     -1,
+     0.05
+    ],
+    "pctAt": 0.614,
+    "noteAt": 0.744,
+    "pal": "fall"
+   },
+   "yr": 2024,
+   "text": "In January 2024, Byju's offered new shares to its existing shareholders, at a valuation reported at about 225 million dollars, 99 percent below the peak. Some of its investors challenged that offer in court.",
+   "visual": "`rocket` (fall): the rights issue ~$225m (reported); 99% below $22bn"
+  },
+  {
+   "id": "b23",
+   "chapter": "4 · The markdowns",
+   "scene": "zero",
+   "p": {
+    "bAt": 0.051,
+    "pAt": 0.27,
+    "qAt": 0.531,
+    "peakAt": 0.794,
+    "pal": "fall"
+   },
+   "yr": 2024,
+   "text": "Then the zeros. A BlackRock fund filing for March 2024 valued its stake at nothing. And in June 2024, Prosus, which owned 9.6 percent, wrote its stake down to zero, because of what it called the significant decrease in value for equity investors. That stake had been worth about 2.1 billion dollars at the peak.",
+   "visual": "two ledgers stamped $0: BlackRock fund (Mar 2024 filing), Prosus annual report (Jun 2024); Prosus quote",
+   "say": "Then the zeros. A BlackRock fund filing for March 2024 valued its stake at nothing. And in June 2024, Prosus, which owned nine point six percent, wrote its stake down to zero, because of what it called the significant decrease in value for equity investors. That stake had been worth about two point one billion dollars at the peak.",
+   "sfx": [
+    [
+     0.3,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b24",
+   "chapter": "5 · The courts",
+   "scene": "court",
+   "p": {
+    "mode": "us",
+    "c11At": 0.159,
+    "quoteAt": 0.491,
+    "pal": "fall"
+   },
+   "yr": 2024,
+   "text": "In America, Byju's Alpha, now run for the lenders, filed for bankruptcy in Delaware in February 2024. Byju's argued that there had been no event of default. Delaware's Supreme Court disagreed in September 2024. It held that the lenders were entitled to act, because Byju's had conceded the breach in the loan amendments.",
+   "visual": "a generic courthouse (columns); Delaware Supreme Court quote, 23 Sep 2024"
+  },
+  {
+   "id": "b25",
+   "chapter": "5 · The courts",
+   "scene": "court",
+   "p": {
+    "mode": "alpha",
+    "at": 0.02,
+    "rulingAt": 0.329,
+    "denyAt": 0.639,
+    "pal": "fall"
+   },
+   "yr": 2025,
+   "text": "There is also a fight over 533 million dollars that Byju's Alpha moved out in 2022. In February 2025, the bankruptcy court ruled that the transfer was fraudulent. Byju's founders deny any wrongdoing, and the litigation, in America and in India, continues.",
+   "visual": "`court` (cont.): '$533m' card; summary judgment 27 Feb 2025 (Delaware bankruptcy court); 'the founders deny wrongdoing; litigation continues'"
+  },
+  {
+   "id": "b26",
+   "chapter": "5 · The courts",
+   "scene": "india",
+   "p": {
+    "shirtAt": 0.02,
+    "claimAt": 0.241,
+    "admitAt": 0.507,
+    "pal": "fall"
+   },
+   "yr": 2024,
+   "text": "In India, the trigger was cricket. India's cricket board, the BCCI, said it was owed about 1.6 billion rupees under the team sponsorship deal. On the 16th of July 2024, the tribunal in Bengaluru admitted its petition, and Think and Learn entered insolvency. Its board was suspended.",
+   "visual": "the generic team shirt again; BCCI claim ~₹1.59bn (₹158.9 crore); NCLT Bengaluru admits, 16 Jul 2024",
+   "say": "In India, the trigger was cricket. India's cricket board, the B C C I, said it was owed about one point six billion rupees under the team sponsorship deal. On the 16th of July 2024, the tribunal in Bengaluru admitted its petition, and Think and Learn entered insolvency. Its board was suspended."
+  },
+  {
+   "id": "b27",
+   "chapter": "5 · The courts",
+   "scene": "quote",
+   "p": {
+    "head": "Supreme Court of India · 23 October 2024 · insolvency reopened",
+    "quote": {
+     "lines": [
+      "…the NCLT cannot be considered",
+      "a post office that merely puts a",
+      "stamp on the withdrawal application",
+      "submitted by the parties…"
+     ],
+     "who": "Supreme Court of India",
+     "where": "GLAS Trust Company LLC v. Byju Raveendran & Ors., Civil Appeal No. 9986 of 2024",
+     "px": 44
+    },
+    "foot": [
+     "2 Aug 2024: appeals tribunal (NCLAT) accepts the settlement and closes the case · 23 Oct 2024: set aside",
+     ""
+    ],
+    "footAt": 0.03,
+    "pal": "fall"
+   },
+   "yr": 2024,
+   "text": "Within weeks, the debt was settled and an appeals tribunal closed the case. GLAS Trust appealed. In October 2024, India's Supreme Court reopened the insolvency. The tribunal, it said, cannot be considered a post office that merely puts a stamp on a withdrawal.",
+   "visual": "Supreme Court of India, GLAS Trust v. Byju Raveendran, 23 Oct 2024",
+   "say": "Within weeks, the debt was settled and an appeals tribunal closed the case. Glass Trust appealed. In October 2024, India's Supreme Court reopened the insolvency. The tribunal, it said, cannot be considered a post office that merely puts a stamp on a withdrawal."
+  },
+  {
+   "id": "b28",
+   "chapter": "6 · What is left",
+   "scene": "claims",
+   "p": {
+    "at": 0.211,
+    "glasAt": 0.329,
+    "bcciAt": 0.776,
+    "pal": "fall"
+   },
+   "yr": 2026,
+   "text": "So who is owed? The latest list of creditors, from November 2026, admits claims of 121 billion rupees. 114 billion of them belong to the lenders' agent, GLAS Trust: about 1.37 billion dollars, and more than 99 percent of the creditors' votes. The cricket debt that started the case was one seventy-second of that.",
+   "visual": "a stacked bar of admitted claims: GLAS ₹114.3bn (99.25% of votes) vs BCCI ₹1.6bn, 72x",
+   "say": "So who is owed? The latest list of creditors, from November 2026, admits claims of 121 billion rupees. 114 billion of them belong to the lenders' agent, Glass Trust: about one point three seven billion dollars, and more than 99 percent of the creditors' votes. The cricket debt that started the case was one seventy-second of that."
+  },
+  {
+   "id": "b29",
+   "chapter": "6 · What is left",
+   "scene": "today",
+   "p": {
+    "empAt": 0.02,
+    "staffAt": 0.233,
+    "dueAt": 0.665,
+    "pal": "fall"
+   },
+   "yr": 2026,
+   "text": "Employees have filed 1,884 claims of their own. In October 2026, the resolution professional put Think and Learn's staff at about 3,100. And bids for what is left of it are due on the 30th of December 2026.",
+   "visual": "1,884 employee claims; ~3,100 staff (Form G, Oct 2026); resolution plans due 30 Dec 2026",
+   "say": "Employees have filed one thousand, eight hundred and eighty-four claims of their own. In October 2026, the resolution professional put Think and Learn's staff at about three thousand, one hundred. And bids for what is left of it are due on the 30th of December 2026."
+  },
+  {
+   "id": "b30",
+   "chapter": "6 · What is left",
+   "scene": "path",
+   "p": {
+    "at": 0.03,
+    "fallAt": 0.426,
+    "pal": "fall"
+   },
+   "yr": 2024,
+   "text": "Here is the whole path. Funding rounds climbing from 5.75 billion dollars to 22. Then the marks from investors coming down: 11.5, 8.4, about 1, a rights issue at about 225 million, and zero.",
+   "visual": "the full valuation path 2019-2024, rounds (bright) then marks (dark)",
+   "say": "Here is the whole path. Funding rounds climbing from five point seven five billion dollars to 22. Then the marks from investors coming down: eleven point five, eight point four, about 1, a rights issue at about 225 million, and zero."
+  },
+  {
+   "id": "b31",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "px": 32,
+    "items": [
+     "Valuations: funding-round prices or investors' own marks, not market prices",
+     "The zero: two investors' write-downs (a BlackRock fund, Prosus), not a sale",
+     "Rupees: consolidated accounts as reported; 1 crore = 10 million",
+     "Dollars: about, at each fiscal year's average rate (FRED; FY2022 ₹74.5 per $)",
+     "The founders dispute much of the lenders' case; courts have not finished"
+    ],
+    "pal": "fall"
+   },
+   "yr": 2026,
+   "text": "Some limits. A valuation is the price of a funding round, or an investor's own estimate, not a stock market price. The zero is two investors' write-downs, not a sale. The rupee figures are Byju's consolidated accounts as reported, and our dollar figures use each year's average exchange rate. The founders dispute much of the lenders' case, and the courts have not finished.",
+   "visual": "numbered limits"
+  },
+  {
+   "id": "b32",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "px": 38,
+    "items": [
+     "It spent far more than it earned: ₹258 out for every ₹100 in (FY2022)",
+     "The $1.2bn loan needed accounts on time; they came late",
+     "A ₹1.6bn bill opened the insolvency; lenders hold 99%+ of the votes"
+    ],
+    "pal": "fall"
+   },
+   "yr": 2026,
+   "text": "Three things. First, Byju's spent far more than it earned, and borrowed and raised the difference. Second, the loan depended on accounts arriving on time, and they did not. Third, a 1.6 billion rupee sponsorship bill opened the insolvency, but the lenders hold almost all of the votes on how it ends.",
+   "visual": "three numbered points",
+   "say": "Three things. First, Byju's spent far more than it earned, and borrowed and raised the difference. Second, the loan depended on accounts arriving on time, and they did not. Third, a one point six billion rupee sponsorship bill opened the insolvency, but the lenders hold almost all of the votes on how it ends."
+  },
+  {
+   "id": "b33",
+   "chapter": "Three things",
+   "scene": "split",
+   "p": {
+    "hi": "$22bn",
+    "lo": "$0",
+    "loAt": 0.35,
+    "reprise": true,
+    "pal": "fall"
+   },
+   "yr": 2024,
+   "text": "From 22 billion dollars, to a stake written down to zero, in about two years.",
+   "visual": "`coldopen` reprise: the split classroom, bright to dark"
+  },
+  {
+   "id": "b34",
+   "chapter": "Three things",
+   "scene": "endcard",
+   "p": {
+    "pal": "fall"
+   },
+   "yr": 2026,
+   "text": "This is Where They Fell: tech companies, told through the decisions they made and the numbers that followed. Every number in this video comes from a filing, a court record or a named source, listed in the description. If you want the next company's story, subscribe to Where They Fell.",
+   "visual": "channel name, space for end-screen elements; one ask: subscribe"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "fin": [
+  {
+   "fy": "FY2020",
+   "inc": 2511.77,
+   "exp": 2873.34,
+   "loss": 231.69,
+   "promo": 900.0,
+   "fx": 70.903,
+   "inc_usd_m": 354.3,
+   "exp_usd_m": 405.2,
+   "loss_usd_m": 32.7,
+   "spend_per_100": 114,
+   "promo_pct": 35.8
+  },
+  {
+   "fy": "FY2021",
+   "inc": 2428.39,
+   "exp": 7027.47,
+   "loss": 4588.75,
+   "promo": 2251.0,
+   "fx": 74.225,
+   "inc_usd_m": 327.2,
+   "exp_usd_m": 946.8,
+   "loss_usd_m": 618.2,
+   "spend_per_100": 289,
+   "promo_pct": 92.7
+  },
+  {
+   "fy": "FY2022",
+   "inc": 5298.4,
+   "exp": 13668.4,
+   "loss": 8245.2,
+   "promo": 4143.9,
+   "fx": 74.496,
+   "inc_usd_m": 711.2,
+   "exp_usd_m": 1834.8,
+   "loss_usd_m": 1106.8,
+   "spend_per_100": 258,
+   "promo_pct": 78.2
+  }
+ ],
+ "path": [
+  {
+   "t": "2019-07",
+   "v": 5.75,
+   "kind": "round"
+  },
+  {
+   "t": "2020-12",
+   "v": 11.0,
+   "kind": "round"
+  },
+  {
+   "t": "2021-06",
+   "v": 16.5,
+   "kind": "round"
+  },
+  {
+   "t": "2021-10",
+   "v": 18.0,
+   "kind": "round"
+  },
+  {
+   "t": "2022-03",
+   "v": 22.0,
+   "kind": "round"
+  },
+  {
+   "t": "2022-10",
+   "v": 11.5,
+   "kind": "mark"
+  },
+  {
+   "t": "2023-03",
+   "v": 8.4,
+   "kind": "mark"
+  },
+  {
+   "t": "2023-10",
+   "v": 1.0,
+   "kind": "mark"
+  },
+  {
+   "t": "2024-01",
+   "v": 0.225,
+   "kind": "mark"
+  },
+  {
+   "t": "2024-03",
+   "v": 0.0,
+   "kind": "mark"
+  },
+  {
+   "t": "2024-06",
+   "v": 0.0,
+   "kind": "mark"
+  }
+ ],
+ "late": {
+  "FY2021": 17.5,
+  "FY2022": 21.8,
+  "FY2023": 42.5,
+  "deadline": 6.0
+ },
+ "fact": {
+  "users_early2021_m": 80.0,
+  "paying_early2021_m": 5.5,
+  "users_2022_m": 150.0,
+  "founded": 2011.0,
+  "app_launch": 2015.0,
+  "stadium_students": 25000.0,
+  "aakash_bn": 1.0,
+  "epic_m": 500.0,
+  "tynker_m": 200.0,
+  "acquisitions_fy22": 9.0,
+  "bcci_agreement": 2019.0,
+  "fifa_sponsor": 2022.0,
+  "loan_bn": 1.2,
+  "lenders": 37.0,
+  "staff_oct2022": 50000.0,
+  "cuts_oct2022": 2500.0,
+  "deferred_pct_fy21": 40.0,
+  "prosus_stake_pct": 9.6,
+  "prosus_stake_peak_bn": 2.1,
+  "prosus_loss_m": 493.0,
+  "alpha_transfer_m": 533.0,
+  "bcci_claim_cr": 158.9,
+  "glas_claim_cr": 11432.9887753,
+  "glas_vote_pct": 99.25,
+  "claims_admitted_cr": 12096.4463525,
+  "claims_received_cr": 18817.0649098,
+  "employee_claims": 1884.0,
+  "employee_claims_cr": 130.4046867,
+  "staff_2026": 3100.0,
+  "plans_due": 2026.0
+ },
+ "derived": {
+  "peak_bn": 22.0,
+  "mult_fy22": 30.9,
+  "glas_bn_inr": 114.3,
+  "bcci_bn_inr": 1.59,
+  "glas_over_bcci": 72.0,
+  "glas_usd_bn": 1.37,
+  "admitted_bn_inr": 121.0,
+  "received_bn_inr": 188.2,
+  "glas_share_admitted": 94.5,
+  "rights_fall_pct": 99.0,
+  "staff_ratio": 6.2,
+  "inc_bn_inr": {
+   "FY2020": 25.1,
+   "FY2021": 24.3,
+   "FY2022": 53.0
+  },
+  "exp_bn_inr": {
+   "FY2020": 28.7,
+   "FY2021": 70.3,
+   "FY2022": 136.7
+  },
+  "loss_bn_inr": {
+   "FY2020": 2.3,
+   "FY2021": 45.9,
+   "FY2022": 82.5
+  },
+  "promo_bn_inr_fy22": 41.4
+ }
+}
