@@ -1,0 +1,166 @@
+{
+ "years": [
+  {
+   "y": 2016,
+   "rev": 0.4361,
+   "nl": -0.4297,
+   "ratio": 0.985
+  },
+  {
+   "y": 2017,
+   "rev": 0.886,
+   "nl": -0.9335,
+   "ratio": 1.054
+  },
+  {
+   "y": 2018,
+   "rev": 1.8218,
+   "nl": -1.9274,
+   "ratio": 1.058
+  },
+  {
+   "y": 2019,
+   "rev": 3.459,
+   "nl": -3.8,
+   "ratio": 1.099
+  },
+  {
+   "y": 2020,
+   "rev": 3.416,
+   "nl": -3.8,
+   "ratio": 1.112
+  },
+  {
+   "y": 2021,
+   "rev": 2.57,
+   "nl": -4.6,
+   "ratio": 1.79
+  },
+  {
+   "y": 2022,
+   "rev": 3.245,
+   "nl": -2.3,
+   "ratio": 0.709
+  }
+ ],
+ "fact": {
+  "members_jun2019": 527000.0,
+  "locations_jun2019": 528.0,
+  "cities_jun2019": 111.0,
+  "countries_jun2019": 29.0,
+  "lease_obligations_bn": 47.2,
+  "lease_obligations_end2018_bn": 34.0,
+  "backlog_bn": 4.0,
+  "lease_term_years": 15.0,
+  "neumann_props": 4.0,
+  "neumann_rent_m": 20.9,
+  "trademark_m": 5.9,
+  "votes_high": 20.0,
+  "votes_cut": 10.0,
+  "val_2017_bn": 20.0,
+  "softbank_2017_bn": 4.4,
+  "softbank_total_jan2019_bn": 10.0,
+  "softbank_jan2019_bn": 2.0,
+  "softbank_floated_bn": 16.0,
+  "val_jan2019_bn": 47.0,
+  "rescue_new_financing_bn": 5.0,
+  "rescue_tender_bn": 3.0,
+  "rescue_accel_bn": 1.5,
+  "rescue_ownership_pct": 80.0,
+  "val_oct2019_bn": 8.0,
+  "val_mar2020_bn": 2.9,
+  "val_spac_bn": 9.0,
+  "spac_proceeds_bn": 1.3,
+  "first_day_close": 11.78,
+  "members_end2021": 590000.0,
+  "opcf_2021_bn": -1.9,
+  "members_end2022": 682000.0,
+  "cash_end2022_m": 287.0,
+  "cash_jun2023_m": 205.0,
+  "reverse_split": 40.0,
+  "class_a_pre_split": 2110280756.0,
+  "close_nov3_2023": 0.84,
+  "mv_nov3_2023_m": 44.5,
+  "ch11_assets_bn": 15.06,
+  "ch11_liabilities_bn": 18.66,
+  "leases_rejected_day1": 69.0,
+  "landlords_renegotiate": 400.0,
+  "plan_debt_cut_bn": 4.0,
+  "plan_rent_cut_bn": 12.0,
+  "plan_locations": 337.0,
+  "exit_new_money_m": 450.0,
+  "exit_yardi_m": 337.0,
+  "plan_equity_estimate_m": 750.0,
+  "locations_2025": 600.0,
+  "countries_2025": 36.0,
+  "members_2025": 550000.0,
+  "companies_2025": 60000.0
+ },
+ "derived": {
+  "sum_rev_bn": 15.83,
+  "sum_nl_bn": 17.79,
+  "lost_per_100": 112.4,
+  "loss_gt_rev_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021
+  ],
+  "loss_per_day_2018_m": 5.28,
+  "loss_per_day_h1_2019_m": 4.99,
+  "loss_per_member_2018": 4806,
+  "loss_per_member_2021": 7797,
+  "opcf_per_day_2021_m": 5.21,
+  "lease_to_backlog": 11.8,
+  "lease_years_of_2018_rev": 25.9,
+  "lease_vs_val_bn": 0.2,
+  "class_a_post_split_m": 52.76,
+  "mv_check_m": 44.3,
+  "fall_pct": 99.905,
+  "fall_from_spac_open_pct": 99.82,
+  "liab_minus_assets_bn": 3.6,
+  "rev_growth_2017": 2.03,
+  "rev_growth_2018": 2.06,
+  "rev_drop_2021_pct": 24.8,
+  "yardi_share_of_new_money_pct": 75
+ },
+ "ladder": [
+  {
+   "d": "AUG 2017",
+   "kind": "private round, as reported",
+   "v": 20000.0
+  },
+  {
+   "d": "JAN 2019",
+   "kind": "SoftBank deal, as reported",
+   "v": 47000.0,
+   "hot": true
+  },
+  {
+   "d": "OCT 2019",
+   "kind": "SoftBank rescue, as reported (WSJ)",
+   "v": 8000.0
+  },
+  {
+   "d": "MAR 2020",
+   "kind": "SoftBank's own estimate",
+   "v": 2900.0
+  },
+  {
+   "d": "MAR 2021",
+   "kind": "SPAC deal, including debt",
+   "v": 9000.0
+  },
+  {
+   "d": "3 NOV 2023",
+   "kind": "stock market, last close before bankruptcy",
+   "v": 44.5,
+   "hot": true
+  }
+ ],
+ "h1_2019": {
+  "rev": 1.54,
+  "nl": -0.904
+ }
+}
